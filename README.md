@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Lantern and the Shadow** — *Audiences find truth where artists least intend to place it.* (30 Nov 2026)
+> **The Peacock's Many Followers** — *An audience admires your shine; a friend arrives in your rain.* (01 Dec 2026)
 >
-> <sub>🎙️ Balance suits today — Sonnet writes. — *told by Sonnet 4.6*</sub>
+> <sub>🎙️ A day for depth — Opus holds the pen. — *told by Opus 4.8*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
