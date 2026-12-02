@@ -15,7 +15,7 @@
 </div>
 
 <!--FABLE:START-->
-> **The Peacock's Many Followers** — *An audience admires your shine; a friend arrives in your rain.* (01 Dec 2026)
+> **The Weaver and the Loom-Spirit** — *An agent obeys your last instruction, not your changing mind.* (02 Dec 2026)
 >
 > <sub>🎙️ A day for depth — Opus holds the pen. — *told by Opus 4.8*</sub>
 <!--FABLE:END-->
