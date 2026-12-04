@@ -15,7 +15,7 @@
 </div>
 
 <!--FABLE:START-->
-> **The Weaver and the Loom-Spirit** — *An agent obeys your last instruction, not your changing mind.* (02 Dec 2026)
+> **The Mirror and the Lantern** — *Flattery reflects the crowd; truth reveals them, and only truth endures.* (04 Dec 2026)
 >
 > <sub>🎙️ A day for depth — Opus holds the pen. — *told by Opus 4.8*</sub>
 <!--FABLE:END-->
