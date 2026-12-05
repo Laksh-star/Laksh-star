@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Mirror and the Lantern** — *Flattery reflects the crowd; truth reveals them, and only truth endures.* (04 Dec 2026)
+> **The Peacock and the Crow** — *Ornament without function becomes a burden when storms arrive.* (05 Dec 2026)
 >
-> <sub>🎙️ A day for depth — Opus holds the pen. — *told by Opus 4.8*</sub>
+> <sub>🎙️ I am the swiftest of the three, costing least to set a thought free — who writes today? — *told by Haiku 4.5*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
