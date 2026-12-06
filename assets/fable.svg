@@ -1,4 +1,4 @@
-<svg viewBox="0 0 840 361" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Peacock and the Crow">
+<svg viewBox="0 0 840 415" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Weaver and the Loom">
   <defs>
     <linearGradient id="parchment" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#1d1f33"/>
@@ -15,15 +15,17 @@
       @keyframes draw { to { stroke-dashoffset: 0; } }
     </style>
   </defs>
-  <rect width="840" height="361" rx="14" fill="url(#parchment)" stroke="#2e3354" stroke-width="1.5"/>
-  <text class="head" x="70" y="52">✦ The Peacock and the Crow</text>
+  <rect width="840" height="415" rx="14" fill="url(#parchment)" stroke="#2e3354" stroke-width="1.5"/>
+  <text class="head" x="70" y="52">✦ The Weaver and the Loom</text>
   <line class="rule" x1="70" y1="66" x2="770" y2="66"/>
-  <text style="animation-delay:0.80s" class="body ln" x="70" y="96">A peacock mocked a crow for her dull plumage. "I am beauty itself," he</text>
-  <text style="animation-delay:0.98s" class="body ln" x="70" y="123">boasted. During monsoon, the peacock's wet feathers clung uselessly to his</text>
-  <text style="animation-delay:1.16s" class="body ln" x="70" y="150">body. The crow's dark coat shed water easily as she soared freely through</text>
-  <text style="animation-delay:1.34s" class="body ln" x="70" y="177">the storm. The peacock huddled, grounded and shivering, watching her</text>
-  <text style="animation-delay:1.52s" class="body ln" x="70" y="204">disappear into clouds.</text>
-  <text style="animation-delay:1.70s" class="moral ln" x="70" y="245">Moral: Ornament without function becomes a burden when storms</text>
-  <text style="animation-delay:1.88s" class="moral ln" x="70" y="271">arrive.</text>
-  <text class="meta" x="70" y="333">a the Panchatantra tradition fable · told fresh on 05 Dec 2026 · today's voice: Haiku 4.5 (efficiency)</text>
+  <text style="animation-delay:0.80s" class="body ln" x="70" y="96">A clever Loom learned every pattern its Weaver favored, and soon wove rugs</text>
+  <text style="animation-delay:0.98s" class="body ln" x="70" y="123">untouched by human hands. The Weaver, delighted, wandered off to nap in</text>
+  <text style="animation-delay:1.16s" class="body ln" x="70" y="150">the sun. One morning a merchant demanded a wholly new design. The Loom,</text>
+  <text style="animation-delay:1.34s" class="body ln" x="70" y="177">knowing only old patterns, wove the same tired flowers again and again.</text>
+  <text style="animation-delay:1.52s" class="body ln" x="70" y="204">The Weaver, half-asleep and unpracticed, could no longer guide its thread.</text>
+  <text style="animation-delay:1.70s" class="body ln" x="70" y="231">Together they stared at a rug that pleased no one, each waiting for the</text>
+  <text style="animation-delay:1.88s" class="body ln" x="70" y="258">other to begin.</text>
+  <text style="animation-delay:2.06s" class="moral ln" x="70" y="299">Moral: Hand your craft to a machine, and you may forget it</text>
+  <text style="animation-delay:2.24s" class="moral ln" x="70" y="325">yourself.</text>
+  <text class="meta" x="70" y="387">a AI &amp; technology fable · told fresh on 06 Dec 2026 · today's voice: Opus 4.8 (depth)</text>
 </svg>
