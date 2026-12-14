@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Peacock and the Crow** — *Beauty attracts danger; invisibility sometimes grants the safer wisdom.* (13 Dec 2026)
+> **The Merchant and His Automated Clerk** — *Tools amplify human intent; wisdom lies in knowing when to override them.* (14 Dec 2026)
 >
-> <sub>🎙️ I am the swiftest of the three, costing least to set a thought free — who writes today? — *told by Haiku 4.5*</sub>
+> <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
