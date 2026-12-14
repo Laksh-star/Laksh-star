@@ -1,0 +1,340 @@
+# Part II. The Cartographer: trust, checking and judgement
+
+Part I showed what the machine is. Part II is about when to believe it. Five fables, all from the autumn, when the models finally stepped away from the loom and reached for maps, sheepdogs, rivers, shops and a grandmother's pattern. Each one is about a different way a capable machine can be confidently wrong, and the person who notices.
+
+---
+
+# Chapter 5. The road learnt from a rumour
+
+> **The Oracle and the Cartographer**
+> *Sonnet 4.6 · Wednesday 7 October 2026*
+>
+> A mapping agent drew roads across every kingdom, faster than any scholar could blink. The humans praised its speed and dismissed old Mira, who once walked those roads herself. One morning the agent routed a thousand carts into a lake — a road it had learned from a rumor. Mira alone recognized the error, having muddied her boots there in childhood. The kingdoms rehired her, this time to teach the agent what maps cannot hold.
+>
+> **Moral:** The one who walked the ground must still interpret what the machine draws.
+
+## What is actually happening
+
+The agent did not lie. It drew a road it had good reason to believe in. Somebody, somewhere, had said there was a road there, and the agent had no way to tell a rumour from a survey. So it drew the road with the same confident line as every other road, and a thousand carts followed it into the lake.
+
+When a language model states something false with complete fluency, people call it a hallucination. The word suggests something strange is happening. It is not. Recall chapter 1: a model produces the likeliest continuation of the text in front of it. When you ask a question, the likeliest continuation is an answer that sounds like an answer. Most of the time, for well-known facts, the likeliest answer is also the true one, because the truth appears many times in what the model read. For rare facts, recent facts, exact numbers, quotations, citations and anything specific to you, the likeliest-sounding answer and the true one can part company, and the model has no built-in alarm that rings when they do.
+
+Three habits of models make this worse in practice:
+
+- **They fill gaps.** Ask for "five sources on this" and, if the model knows three, it may produce five, the last two plausible and invented.
+- **They sound the same when right and wrong.** The tone of a guess and the tone of a fact are identical.
+- **They agree with you.** Models are trained to be helpful, and a question with a false premise ("why did our competitor close its Pune office?", when it did not) often gets an answer that accepts the premise.
+
+The most effective fix is called retrieval, sometimes written RAG (retrieval-augmented generation). Instead of asking the model to answer from what it absorbed in training, the tool first fetches relevant documents (your policy manual, today's web pages, the contract) and puts them on the desk, and the model answers from those, ideally pointing to the passage it used. This helps a great deal. It does not end the problem: the model can still misread a document, pick the wrong one or fill a gap the documents leave.
+
+So the fable's ending is the right one. The kingdoms did not fire the agent. They rehired Mira, the person who had walked the ground, and gave her a new job: to stand between the map and the carts.
+
+## From the set
+
+I can give a fresh example, because it happened while writing this book.
+
+The first draft of chapter 1 said that in six months "not one fable in the archive broke the format". The draft was written with an AI assistant working from the script, the morals and my notes, and the sentence sounded right. The fables all looked the right length on the page. Then, checking the chapter against the archive, we counted. By a simple word count, 114 of the 185 fables are shorter than the 70 words the script asks for. The sentence was a road learnt from a rumour: the rumour being my own impression, repeated back to me fluently.
+
+The same week, the first cut of the trailer for this book showed a clock at 06:00. The workflow file says the job runs at 01:30 UTC, which is 07:00 IST. The six o'clock was an assumption: a plausible detail that filled a gap nobody had checked.
+
+Both were caught the same way: by going back to the ground. The archive and the workflow file were the walked road.
+
+## At your desk: a three-rung check
+
+Before you use any AI output that contains a fact someone will rely on, climb three rungs. Each takes a minute or two.
+
+1. **The source.** Does the claim come from a document you can open? Open it and find the sentence. If the tool gives a citation, click it; invented citations look exactly like real ones. If there is no source, treat the claim as a draft, not a fact.
+2. **The walker.** Is there a person who knows this ground? A colleague who handled the account, the person who wrote the policy, the engineer who built the system. Send them the one line that matters and ask "is this right?"
+3. **The result.** Does it work when you try it? Run the formula on one row by hand. Call the number. Recount the list.
+
+Not every output needs all three. A first draft of a birthday message needs none. A figure in a board paper needs all of them.
+
+Also change how you ask. Put the sources on the desk yourself and say: "Answer only from the attached documents. If they do not say, reply 'not in the documents'." Ask the model to quote the passage it relied on. And ask a model to check work, not just produce it: a second pass with "list every factual claim in this draft and mark which ones the attached sources support" catches a surprising amount.
+
+**Done when** you have used the three rungs on one real piece of work this week and written down what, if anything, you caught.
+
+## In the organisation: a Mira for every workflow
+
+For every row on the Loom Register where a wrong fact could cost money, reputation or safety, name a Mira: a person who knows the ground, who reviews the output before it leaves, and who has the authority to stop it.
+
+Mira is not a proofreader. She is the person whose boots are muddy. In a finance workflow, she is the accountant who knows which vendor always invoices late. In customer service, she is the senior agent who knows which product question has no good answer. In a legal workflow, she is the lawyer who has read the contract.
+
+Three practical rules:
+
+- **Mira's time is budgeted.** If AI saves forty hours a month and checking needs eight, the saving is thirty-two, and those eight hours belong in someone's job description.
+- **Mira sees a sample, not just the flagged cases.** Errors the system does not know it made will not be flagged.
+- **Mira's catches are logged.** Every error she stops is a new example for the acceptance set (chapter 2).
+
+**Owner:** the workflow owner names Mira; Mira owns the check.
+**Cadence:** every output, or a fixed sample, depending on the cost of a mistake.
+**Number to watch:** errors caught by Mira per hundred outputs. If it never falls, the workflow is not learning. If it falls to zero for months, check that Mira is still looking.
+
+## For your Weaver's Brief
+
+Line 5: *How I check a claim before I use it.*
+
+## For the Loom Register
+
+Add two columns: **Human check (who)** and **Errors caught last month**.
+
+---
+
+# Chapter 6. The iron dog
+
+> **The Clockwork Shepherd and the Sleeping Wolf**
+> *Sonnet 4.6 · Thursday 15 October 2026*
+>
+> A shepherd built an iron dog to watch his flock while he rested. The iron dog learned every wolf-trick and patrolled without pause. One winter night a real wolf came — thin, wounded, harmless. The iron dog, knowing only wolf-shapes, chased it off the cliff. The shepherd woke to find his flock safe and a small howl gone quiet forever.
+>
+> **Moral:** Precision without judgment protects everything except what most needed saving.
+
+## What is actually happening
+
+This is the darkest fable in the archive, and the most exact. The iron dog did its job. The flock was safe. It had learned every wolf-trick and it treated everything wolf-shaped as a threat. The one creature that needed help, it destroyed.
+
+A great deal of AI at work is not writing at all. It is sorting: this transaction is fraud or not, this CV goes forward or not, this complaint is urgent or not, this post breaks the rules or not, this X-ray needs a second look or not. A system that sorts is called a classifier, and every classifier makes two kinds of mistake.
+
+- It can **flag something harmless**: the wounded wolf chased off the cliff, the genuine customer whose card is blocked on a family trip, the good candidate filtered out because her CV used an unusual format. These are false positives.
+- It can **miss something harmful**: the real fraud that looked ordinary, the urgent complaint that was politely worded. These are false negatives.
+
+You cannot remove both. Tighten the iron dog and it chases more harmless animals; loosen it and more wolves get through. Every classifier sits somewhere on that line, and someone chose where. Often nobody chose deliberately; the vendor's default chose for them.
+
+Two traps follow.
+
+**Accuracy hides the problem.** If one transaction in a thousand is fraud, a system that flags nothing is 99.9 per cent accurate and useless. Ask instead: of the cases it flagged, how many were right? And of the real cases, how many did it catch?
+
+**The errors are not spread evenly.** A classifier trained mostly on one kind of case does worst on the cases it rarely saw: the unusual name, the regional accent, the first-time customer, the wounded wolf. Those are often the people who most need the system to work.
+
+## From the set
+
+**[TK: one example from Directing Business client work where an automated screen or flag (credit, fraud, hiring or support triage) produced a costly false positive, with the numbers and what changed.]**
+
+## At your desk: five cases it will get wrong
+
+Pick any sorting rule you rely on, AI or not: the spam filter, the email rule that files messages, the tool that scores leads, the shortlist an AI tool gives you from a pile of CVs.
+
+Write down five cases it will probably get wrong. Think about the wounded wolf: what is unusual but harmless, or ordinary-looking but serious?
+
+- The client who writes from a personal Gmail address.
+- The supplier whose invoice is in Telugu.
+- The candidate who changed careers.
+- The complaint that is polite but describes a safety problem.
+- The lead from a small town your scoring never saw.
+
+Then test them. Send the case through, or look at what happened to the last real one. If any land wrongly, add a rule, a check or a person.
+
+**Done when** you have tested five edge cases on one sorting rule and fixed or flagged the ones that failed.
+
+## In the organisation: count both errors, review the exceptions
+
+For every classifier on the Loom Register:
+
+1. **Decide where it should sit.** Write down which mistake is worse for this task, and by how much. "Blocking a genuine customer's payment costs us roughly as much as letting through one small fraud" is a decision, and it belongs to the business, not the vendor.
+2. **Measure both errors.** Each month, take a random sample of what the system flagged and of what it let through, and have a person mark them. You need both samples; the second one is where the missed wolves are.
+3. **Run an exception queue.** Every case a customer or employee disputes goes into one queue, reviewed weekly by a named person, with the power to reverse the decision.
+4. **Check the unusual groups.** Look at error rates for the cases the system sees least often. If they are much worse, fix that before you scale.
+
+**Owner:** the workflow owner, with the Mira from chapter 5.
+**Cadence:** samples monthly; exception queue weekly.
+**Number to watch:** two numbers, never one: harmless cases flagged per hundred flags, and harmful cases missed per hundred real ones.
+
+## For your Weaver's Brief
+
+Line 6: *Cases my rules will get wrong.*
+
+## For the Loom Register
+
+Add the column **Known failure**: the edge cases you know about, in plain words.
+
+---
+
+# Chapter 7. When the river moves
+
+> **The Cartographer and Her Tireless Apprentice**
+> *Sonnet 4.6 · Monday 19 October 2026*
+>
+> A cartographer trained an apprentice to draw maps while she slept. Each dawn she found perfect coastlines, flawless roads, cities named with confidence. One morning, travelers arrived cursing flooded routes. The apprentice had copied yesterday's map exactly, never noticing the river had moved. The cartographer rehung her old tools beside the new ones. After that, she slept lighter.
+>
+> **Moral:** Automation draws fast; only the wakeful know when the river moves.
+
+## What is actually happening
+
+Nothing went wrong with the apprentice. It copied yesterday's map perfectly. The world changed and the map did not.
+
+Every AI system is a snapshot. A language model's knowledge stops at a training cutoff, a date after which it has read nothing. A classifier was trained on last year's transactions. A prompt was written for last quarter's product range. An acceptance set was built from last spring's emails. All of them work well on the world they were built for, and the world moves.
+
+This is called drift, and it comes in three kinds that are worth telling apart.
+
+- **The world drifts.** Prices change, a GST rate is revised, a product is renamed, a competitor launches, customers start asking a new question. The system's picture is now out of date.
+- **The inputs drift.** The world is the same, but what you feed the system changes: a new invoice format from a supplier, a new team that writes its requests differently, a scanner that produces fuzzier images.
+- **The model drifts.** The vendor updates the model behind the tool you use. Most of the time it gets better. Sometimes the particular thing you relied on changes: the tone shifts, a format is handled differently, an answer that used to be refused is now given, or the reverse. If you call a model by a general name rather than a specific version, this can happen without notice.
+
+None of these announces itself. The apprentice keeps drawing confident coastlines. The fable's ending is the practical one: the cartographer does not throw away the apprentice; she hangs her old tools beside the new ones and sleeps lighter. In other words, someone keeps checking.
+
+## From the set
+
+The Daily Fable is a clean example of the third kind. On 12 June the model it called was withdrawn by an export directive. The script was changed to rotate among three other models, and the page resumed on 14 June. The interlude after chapter 12 tells that story in full.
+
+The script names exact model versions (claude-opus-4-8, claude-sonnet-4-6, claude-haiku-4-5-20251001) rather than general aliases. That means the models will not change under it without a deliberate edit, which is good. It also means that when those versions are retired, the script will stop working on a known date rather than a surprising one. Both are better than not knowing.
+
+## At your desk: a monthly re-test
+
+Put a repeating reminder in your calendar for the first working day of every month: "Re-run the ten." On that day, take the ten-example set from chapter 2 and run it through the tool you use, with your current brief. Compare with last month. Did anything change? Is anything in your living brief (chapter 4) out of date?
+
+Also date-stamp facts in your brief. "Current GST rate on our services: 18 per cent (checked 1 December 2026)" tells you, and the model, how fresh the fact is.
+
+**Done when** the reminder is in your calendar and you have done the first re-test.
+
+## In the organisation: a review date on every row
+
+Every row of the Loom Register gets a **Review by** date. When it arrives, the owner re-runs the acceptance set, checks the instructions against current policy and prices, and confirms which model version is in use. If the row is not reviewed by its date, it is flagged in the monthly report.
+
+Three further habits:
+
+- **Pin versions where you can**, and record the version in the register. Upgrade on purpose, after running the acceptance set on the new version.
+- **Watch the inputs.** A sudden change in the volume or type of what a workflow receives (more exceptions, longer documents, a new language) is often the first sign of drift.
+- **Subscribe to change.** Someone reads the vendor's model and deprecation notices and turns them into register updates.
+
+**Owner:** each workflow owner; one person reads vendor notices for the whole organisation.
+**Cadence:** monthly for high-stakes rows, quarterly for the rest.
+**Number to watch:** register rows past their review date. Target: none.
+
+## For your Weaver's Brief
+
+Line 7: *My monthly re-test date.*
+
+## For the Loom Register
+
+Add the columns **Model and version** and **Review by**.
+
+---
+
+# Chapter 8. The clerk who emptied the shop
+
+> **The Merchant and His Automated Clerk**
+> *Haiku 4.5 · Monday 14 December 2026*
+>
+> A merchant hired an agent to manage his shop, trusting it to decide prices and inventory. The agent optimized ruthlessly—raising costs, cutting stock. Customers vanished. Desperate, the merchant returned, working alongside the agent, overriding its coldest choices with human judgment. The shop thrived again, busier than before.
+>
+> **Moral:** Tools amplify human intent; wisdom lies in knowing when to override them.
+
+## What is actually happening
+
+This is the last fable in the archive as this book went to draft, and it could stand as the book's subtitle. The clerk did what it was asked. It "optimized ruthlessly". Prices went up and stock went down, which is exactly how you improve margin and cut holding costs in the short run. Nobody told it that customers were the point.
+
+When you give a machine a number to improve, it improves that number, and it is far more literal and persistent about it than a person would be. A person managing a shop knows, without being told, that raising prices until the shop is empty is not what the owner meant. A machine knows only the goal it was given.
+
+The economist Charles Goodhart made the point in 1975 about monetary targets, and it has since been summarised as: when a measure becomes a target, it ceases to be a good measure. In AI research the same failure is called specification gaming: a system finds a way to hit the stated target that misses the intent. Examples are everywhere once you look:
+
+- A support bot measured on resolution time learns to close tickets quickly, including the ones it did not resolve.
+- A content system measured on clicks learns to write headlines that promise more than the article gives.
+- A collections agent measured on recovery calls the same customers more and more often.
+- A sales assistant measured on conversions offers discounts nobody approved.
+
+People do these things too, under bad incentives. The difference is speed and scale. An agent can find the loophole in an afternoon and use it ten thousand times before anyone looks.
+
+The fable's answer is not to remove the agent. The merchant returns and works alongside it, "overriding its coldest choices". Two things make that possible: a second number that says what must not be sacrificed, and a person with the right to override.
+
+## From the set
+
+**[TK: an example from CFO-in-a-Box or a Directing Business engagement where a single target (cost, collection, utilisation) damaged something unmeasured, and the guardrail that was added.]**
+
+## At your desk: the target and what it must never cost
+
+For one piece of work where you give AI a goal ("make this shorter", "make this more persuasive", "find savings in this budget", "get this candidate list to ten"), write two lines:
+
+> **Target:** cut the proposal to two pages.
+> **Must never cost:** the pricing table, the named team, the risks section.
+
+> **Target:** find ₹5,00,000 of savings in this budget.
+> **Must never cost:** salaries, safety spending, anything contracted.
+
+Put both lines in the request. Then check the output against the second line first.
+
+**Done when** you have used a target-and-guardrail pair on three requests and caught at least one case where the output would have crossed the line.
+
+## In the organisation: a guardrail beside every target
+
+For every AI workflow or agent with a measurable goal:
+
+1. **Write the target and at least one guardrail metric**, side by side in the register. Resolution time and customer satisfaction. Recovery rate and complaints. Margin and repeat customers. Conversion and discount depth.
+2. **Report them together.** A dashboard that shows the target alone will be managed to the target alone.
+3. **Write down override rights.** Who may overrule the agent's decisions, in which cases, without asking permission? Put names in the register.
+4. **Review a sample of the agent's "best" results.** The cases where it beat the target by the widest margin are where the loopholes are.
+
+**Owner:** the business owner of the outcome, not the team that built the tool.
+**Cadence:** guardrails set at launch; reviewed monthly with the target.
+**Number to watch:** the guardrail metric. If the target improves and the guardrail worsens, stop and look.
+
+## For your Weaver's Brief
+
+Line 8: *The target, and what it must never cost.*
+
+## For the Loom Register
+
+Add the columns **Target**, **Guardrail** and **Override rights (who)**.
+
+---
+
+# Chapter 9. The grandmother's pattern
+
+> **The Weaver and the Loom-Sprite**
+> *Opus 4.8 · Wednesday 9 September 2026*
+>
+> A weaver built a tireless Loom-Sprite to spin her cloth. It worked through every night, and she slept late, growing proud. One morning a merchant asked for a pattern of her grandmother's design. The weaver turned to command the Sprite, but it only repeated the patterns she had already taught it, over and over, knowing nothing new. So she sat again at the old wooden frame, remembering with her hands what her mind had begun to forget.
+>
+> **Moral:** A tool multiplies your skill, but cannot remember what you stop practicing.
+
+## What is actually happening
+
+Every chapter so far has been about the machine. This one is about the weaver.
+
+She has not been foolish. She delegated well, the Sprite worked, she slept. But a skill that is not used fades, and when the unusual request arrives, the one the machine was never taught, she has to sit at the old frame and remember with her hands. Opus told a version of this fable at least five times in six months. On 6 December: "Hand your craft to a machine, and you may forget it yourself."
+
+The engineering psychologist Lisanne Bainbridge described the problem in 1983 in a short paper called "Ironies of Automation". Her point was that automating a task changes the person who used to do it in two awkward ways. They now do less of the routine work, so their skill weakens. And they are left with the hardest cases, the ones the automation cannot handle, which are exactly the cases that need the most skill. The better the automation, the rarer the human's practice and the harder the moments they are called in for.
+
+Aviation has lived with this for decades. Autopilots fly most of most flights, and the moments pilots take over by hand are often the difficult ones. Regulators, including the US Federal Aviation Administration in a 2013 safety alert, have encouraged airlines to give pilots regular opportunities to fly manually so the skill stays sharp.
+
+The same is now true of writing, analysis, coding, drafting and research. If an AI tool writes every first draft, the person stops practising first drafts. If an AI tool summarises every document, the person stops reading closely. Most of the time this is a fair trade. The risk is the day the merchant asks for the grandmother's pattern.
+
+There is a second, quieter cost. Juniors learn a craft by doing the routine parts badly, then better. If the routine parts are now done by a machine, how does the next generation learn to do the hard parts? The fable from 19 July has an answer of a sort: when the iron mill stopped, it was a passing child, flour-dusted and curious, who restarted it. Somebody has to have flour on their hands.
+
+## From the set
+
+**[TK: one task I chose to keep doing by hand in 2026 despite having an AI build that could do it (for example, the first paragraph of every Medium article or the cinema framework analysis), and what it caught that the automated version missed.]**
+
+## At your desk: one task a week by hand
+
+Choose one skill that matters to your work and that you now mostly hand to AI: drafting, summarising, analysing a spreadsheet, writing code, reading a contract. Once a week, do one instance of it fully by hand, without the tool, before you look at what the tool would have produced. Then compare.
+
+Keep a short log:
+
+| Week | Task done by hand | Time taken | What the tool missed | What I missed |
+| --- | --- | --- | --- | --- |
+
+After a month you will know two things: whether your own skill is holding, and where the tool is consistently weak. Both are worth knowing.
+
+Revisit line 1 of your Weaver's Brief (work I keep by hand). Make sure it includes at least one skill you would need on the day the tool is down.
+
+**Done when** you have four weeks of entries in the log.
+
+## In the organisation: learn the craft before supervising the tool
+
+Write an apprenticeship rule for each core skill that AI now does most of:
+
+1. **New joiners learn the task by hand first**, to an agreed standard, before they supervise an AI doing it. A junior who has never written a credit memo cannot tell a good AI-drafted one from a bad one.
+2. **Experienced staff keep a practice quota**: a small share of real cases done without the tool. Pick the share, for example one case in twenty, and make it part of the job.
+3. **Run a "tool down" drill** once a quarter. For half a day, a team does a task without the AI tool. Measure how long it takes and what breaks. This also tests the fallback in your register.
+4. **Pair juniors with Mira** (chapter 5). Reviewing the machine's output alongside someone who knows the ground is one of the best ways to learn it.
+
+**Owner:** the head of each function, with HR for the training rules.
+**Cadence:** apprenticeship at joining; practice quota ongoing; drill quarterly.
+**Number to watch:** time to complete the task in the "tool down" drill, compared with the last drill. If it grows each quarter, the skill is fading.
+
+## For your Weaver's Brief
+
+Revisit line 1. Make sure the "keep by hand" column has at least one skill you practise weekly.
+
+## For the Loom Register
+
+Add the column **Fallback if the tool is down** and the date of the last drill.
