@@ -51,7 +51,7 @@
 
 ### A note on this draft
 
-Every fable quoted in this book is printed exactly as a model wrote it, with its date and teller, and appears in full in Book Two, *185 Mornings*. Every count about the fables comes from the public archive at github.com/Laksh-star/Laksh-star and was taken on 14 December 2026. Where a chapter needs a figure from my own logs that is not yet in this draft, the gap is marked **[TK: ...]**, the publishing mark for "to come". Nothing marked TK has been guessed.
+Every fable quoted in this book is printed exactly as a model wrote it, with its date and teller, and appears in full in Book Two, *185 Mornings*. Every count about the fables comes from the public archive at github.com/Laksh-star/Laksh-star and was taken on 14 December 2026. Figures from my own work come from my own records: the Instinct journal and its monthly reviews, my Medium drafts and, for chapter 17, a raga check run on 15 December 2026 on the ten songs in the Vemana listening garden. Where a record was missing, the passage says so rather than guess.
 
 ---
 

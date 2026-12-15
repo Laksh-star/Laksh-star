@@ -94,9 +94,18 @@ The general lesson is that every craft has rules that can be partly written down
 
 In 2026 I built exactly this raga check, to test whether AI-generated music actually followed the raga it claimed. I also built its cousin for writing: an audit that reads a draft against the rules of my own voice (Indian English spelling, no serial comma, a list of banned words, a limit on certain sentence shapes) and quotes each line that breaks one. This book was put through it.
 
-By November there were ten finished sung tracks in my Vemana listening garden, ten verses set in ten ragas from Hindolam to Kadanakuthuhalam, each verified as a real, playable file with a public page. Verified as playable is not the same as verified as in raga, and that gap is the whole point of this chapter.
+In October I set ten Vemana verses in ten ragas. For each one, the compose tool rendered a plain instrumental guide, and each guide was checked before anything else happened: every written note within 30 cents of its pitch, every line filling its tala cycle, no line breaking its raga's rules of movement. Then I gave each guide to Suno, an AI music generator, for a sung version, and published both on a small site, the Vemana listening garden. The composer's notes on that site, dated 8 October, say plainly that whether Suno holds these ragas was still untested.
 
-**[TK: the raga check's per-song results for the ten Vemana tracks (how many stayed in raga, which notes strayed), and the number of lines the voice audit flagged in the first draft of a recent article.]**
+In December, while writing this chapter, I tested it. All ten guides sit on C sharp over a Sa and Pa drone, and all ten sung versions kept that drone. With C sharp as Sa, the share of the sung melody that fell on the raga's own notes ran from 91.4 to 99.5 per cent. Nine of the ten were above 96 per cent. On the plain question, did the machine keep the notes, the answer is mostly yes.
+
+The rules found what the note count hid.
+
+- **Valaji has no Ri.** Suno sang one anyway: about 5 per cent of the melody, held for as long as 0.6 seconds in the last third of the song, a real note rather than a slide. It was the lowest score of the ten.
+- **Sama's Ga belongs only on the way down.** Suno came down through it 17 times, and climbed through it four times.
+- **Kadanakuthuhalam climbs in a zig-zag.** Every required move was there: Ma to Dha six times, the drop from Ni to Ga five times, Ga to Pa six times. So were seven straight climbs the raga forbids.
+- **Two songs moved their home.** In the Hindolam and Shuddha Saveri songs the melody kept its notes, but the bass spent about a third of its time on Ma, and the Hindolam song ends on Ma. Heard with Ma as home, the same five notes become a different raga: Hindolam's become Shuddha Dhanyasi's, and Shuddha Saveri's become Mohanam's. Pitch tracking cannot tell which home a listener hears. A trained ear can.
+
+These are measurements, not listening. The tracker followed the voice through 78 to 88 per cent of each song, and the method confirms a set of notes and the moves between them; it cannot judge gamakas or whether a raga's character survived. That is exactly the division of labour this chapter argues for. The check did not tell me whether the songs are good. It told me where to send a musician's ears first: to Valaji's Ri, to Sama's climbing Ga and to the last bars of two songs that may have quietly changed their Sa.
 
 ## At your desk: turn your craft's rules into a checklist
 
