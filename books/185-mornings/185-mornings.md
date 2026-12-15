@@ -78,6 +78,7 @@ The idea is the one Book One is built on. A machine does exactly what it was tau
 
 ---
 
+![Plate I. The weaver and the loom](plates/plate-01.jpg)
 ## The Weaver and the Loom
 
 *Opus 4.8 · Wednesday 17 June 2026*
@@ -512,6 +513,7 @@ A weaver taught her loom to count threads, then patterns, then seasons. Soon the
 
 ---
 
+![Plate II. The iron dog and the wolf](plates/plate-02.jpg)
 ## The Clockwork Shepherd and the Sleeping Wolf
 
 *Sonnet 4.6 · Thursday 15 October 2026*
@@ -776,6 +778,7 @@ A compiler boasted that it rejected every flawed line ever shown to it. A poet s
 
 ---
 
+![Plate III. The captain who loved the harbour](plates/plate-03.jpg)
 ## The Captain Who Loved the Harbor
 
 *Sonnet 4.6 · Sunday 14 June 2026*
@@ -792,6 +795,7 @@ A captain kept her crew polishing the ship while rival vessels claimed every por
 
 ---
 
+![Plate IV. The heron who waited for clearer water](plates/plate-04.jpg)
 ## The Heron Who Waited for Clearer Water
 
 *Opus 4.8 · Thursday 18 June 2026*
@@ -920,6 +924,7 @@ A ship's captain, unable to choose between two routes, ordered the crew to sail 
 
 ---
 
+![Plate V. The owl who called more meetings](plates/plate-05.jpg)
 ## The Owl Who Called More Meetings
 
 *Sonnet 4.6 · Friday 24 July 2026*
@@ -1448,6 +1453,7 @@ A screenwriter crafted a villain so cunning, audiences booed at every showing. "
 
 ---
 
+![Plate VI. The lantern and the shadow](plates/plate-06.jpg)
 ## The Lantern and the Shadow
 
 *Sonnet 4.6 · Friday 19 June 2026*
@@ -1506,6 +1512,7 @@ A Director hired a Painter to hang a false sunrise behind his set, telling the A
 
 ---
 
+![Plate VII. The filmmaker and the honest mirror](plates/plate-07.jpg)
 ## The Filmmaker and the Honest Mirror
 
 *Sonnet 4.6 · Sunday 5 July 2026*
@@ -2114,6 +2121,7 @@ In a banyan grove, a peacock danced only when the mynah cried, 'Audience gathere
 
 ---
 
+![Plate VIII. The crow and the charging cable](plates/plate-08.jpg)
 ## The Crow and the Charging Cable
 
 *Sonnet 4.6 · Tuesday 16 June 2026*
@@ -2130,6 +2138,7 @@ A crow found a glowing cable and dragged it to her nest, certain it held magic. 
 
 ---
 
+![Plate IX. The crow and the smartphone](plates/plate-09.jpg)
 ## The Crow and the Smartphone
 
 *Haiku 4.5 · Saturday 20 June 2026*
@@ -2244,6 +2253,7 @@ A peacock amassed ten thousand followers by fanning his tail at dawn, each feath
 
 ---
 
+![Plate X. The peacock's followers](plates/plate-10.jpg)
 ## The Peacock's Followers
 
 *Opus 4.8 · Wednesday 22 July 2026*
@@ -2782,6 +2792,8 @@ Twenty fables share the title “The Weaver and the Loom”. Nine share “The L
 
 The spreads below set the morals of each retelling side by side, in date order, with the teller. Read down a column and you can watch an idea being turned over.
 
+![Plate XI. The empty screen](plates/plate-11.jpg)
+
 ### “The Weaver and the Loom”, told 20 times
 
 | Date | Teller | Moral |
@@ -2919,6 +2931,8 @@ Then try it with a machine, and compare. The machine's version will be smoother.
 The script that runs the Daily Fable is about 250 lines of standard-library Python and is free to copy. Appendix D of *The Loom Register* walks through it line by line. If you build your own morning fable, I would like to read it.
 
 — Lakshmi Narayana U, December 2026
+
+![Plate XII. A blank figure, waiting for your story](plates/plate-12.jpg)
 
 ---
 

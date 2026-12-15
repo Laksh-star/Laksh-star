@@ -92,6 +92,36 @@ def nice_date(d):
     return f"{x:%A} {x.day} {x:%B %Y}"
 
 
+# Twelve shadow-puppet plates (Tholu Bommalata style, drawn in code); each sits before
+# the first fable with its title, except XI (Book V) and XII (Afterword).
+PLATES = {
+    'The Weaver and the Loom': (1, 'The weaver and the loom'),
+    'The Clockwork Shepherd and the Sleeping Wolf': (2, 'The iron dog and the wolf'),
+    'The Heron Who Waited for Clearer Water': (4, 'The heron who waited for clearer water'),
+    'The Owl Who Called More Meetings': (5, 'The owl who called more meetings'),
+    'The Captain Who Loved the Harbor': (3, 'The captain who loved the harbour'),
+    'The Lantern and the Shadow': (6, 'The lantern and the shadow'),
+    'The Filmmaker and the Honest Mirror': (7, 'The filmmaker and the honest mirror'),
+    "The Peacock's Followers": (10, "The peacock's followers"),
+    'The Crow and the Charging Cable': (8, 'The crow and the charging cable'),
+    'The Crow and the Smartphone': (9, 'The crow and the smartphone'),
+}
+ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
+_placed = set()
+
+
+def plate(n, caption):
+    return f"![Plate {ROMAN[n - 1]}. {caption}](plates/plate-{n:02d}.jpg)\n"
+
+
+def maybe_plate(f):
+    hit = PLATES.get(f['title'])
+    if hit and f['title'] not in _placed:
+        _placed.add(f['title'])
+        return plate(*hit)
+    return ''
+
+
 def render_fable(f):
     out = [f"## {f['title']}", '', f"*{f['teller']} · {nice_date(f['date'])}*", '']
     if f['ann']:
@@ -124,10 +154,11 @@ def main():
     parts.append(ed.INTRO + '\n---\n')
     for key in ['ai', 'lead', 'cine', 'panch']:
         parts.append(ed.BOOK_INTROS[key] + '\n---\n')
-        parts += [render_fable(f) for f in by[key]]
+        parts += [maybe_plate(f) + render_fable(f) for f in by[key]]
 
     # Book V
     parts.append(ed.BOOK5_INTRO)
+    parts.append(plate(11, 'The empty screen'))
     titles = collections.Counter(f['title'] for f in fs)
     for t in ['The Weaver and the Loom', 'The Lantern and the Shadow', "The Peacock's Followers",
               'The Owl Who Called More Meetings', 'The Captain and the Crossroads']:
@@ -149,7 +180,7 @@ def main():
                  "| Character | Fable 5 | Opus 4.8 | Sonnet 4.6 | Haiku 4.5 | All |\n| --- | --- | --- | --- | --- | --- |\n"
                  + rows + '\n| **All fables** | ' + ' | '.join(f"**{totals[t]}**" for t in tellers) + f" | **{len(fs)}** |\n\n"
                  f"Distinct titles: {len(titles)}. The most repeated: “The Weaver and the Loom”, {titles['The Weaver and the Loom']} times.\n\n---\n")
-    parts.append(ed.AFTERWORD + '\n---\n')
+    parts.append(ed.AFTERWORD + '\n' + plate(12, 'A blank figure, waiting for your story') + '\n---\n')
     # Appendix A
     anns = collections.defaultdict(collections.Counter)
     for f in fs:
