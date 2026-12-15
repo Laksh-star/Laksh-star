@@ -39,6 +39,20 @@ The same week, the first cut of the trailer for this book showed a clock at 06:0
 
 Both were caught the same way: by going back to the ground. The archive and the workflow file were the walked road.
 
+## From my notebook: a verifier that will not say "fake"
+
+Every year around 12 January, Swami Vivekananda's birthday, my phone fills with his quotes. Many are modern motivational lines he never said, forwarded in English, Telugu, Hindi and half a dozen other languages. Ask a chatbot without the source text and it will often agree that he said them. That is this chapter's road learnt from a rumour, travelled at the speed of a forward.
+
+This year I built a checker. The first step had nothing to do with AI. A script pulled all 1,367 English Wikisource pages of the *Complete Works*, dropped index and stub pages, and kept 1,289 documents: 17,396 numbered paragraphs, 1,468,734 words, in a small local search index. Every later step, from training examples to the citations shown in the public app, passes through the same plain verifier over that index.
+
+What it is allowed to say matters most. For a quote pasted in English it returns one of three verdicts: **Verified**, **Closest authentic passages** or **Not found in the corpus**. It never says "proven fake". A quote can be missing from this edition and still be his, in a letter or a translation the corpus lacks. "Not found" is an honest statement about one source. "Fake" would be a claim the tool cannot support. For the eight Indian languages the app bridges the question to the English corpus and shows the closest English passages, which tells you where a teaching probably comes from. It says plainly that it does not check the translation.
+
+The training taught me the sharper lesson. I fine-tuned a small open model on Thinking Machines' Tinker service, and in one round I gave it closed-book targets that still contained exact quotes from paragraphs it would not see. The model learnt that answers have quotation marks. Its rate of answers with no invented quotation fell from 97.2% to 17.6%. It had learnt to make up quotes from memory, which is the exact fault the project exists to catch. Removing the quotation marks from those targets brought it back to 89.6%. The whole project, including that mistake and its fix, cost $27.72 in compute.
+
+So the first rung below, the source, took a concrete shape in this project: the primary text, searched by something that cannot be talked into a verdict. A forward has no source. A model's answer may be right and sounds right either way. Only the text settles it. The app is a public preview, and I have asked readers to paste in the tricky quotes they receive so the next version gets them right.
+
+A check you build yourself should say what it cannot prove. Mine reports where it looked and what it found. Deciding whether a forward is false still takes a person who knows the edition has gaps.
+
 ## At your desk: a three-rung check
 
 Before you use any AI output that contains a fact someone will rely on, climb three rungs. Each takes a minute or two.
@@ -111,6 +125,22 @@ The cases in this book are my own, not my clients', and my own costliest false p
 
 The agent found it itself on 9 November, restored the page and back-filled the missing days. The cost was not money; it was eight days of a status page I trusted showing me a world that had stopped on 1 November. A filter that blocks the wrong things does not raise an alarm. It produces silence, and silence looks like safety. Ask of every guard you add what it will block that you wanted, and how you will find out.
 
+## From my notebook: the reviewer that invented a defect
+
+I got early access to Elorian's Glimpse, a model that reads images and video, while I was finishing a demo video for Sagacity Syndicate, the decision council in chapter 11. I pointed it at things I actually had to ship: two videos, five published brand images, some data files and a chart. Before each run my assistant wrote the answer key from the source file itself. Without one, a fluent reply is easy to believe.
+
+On the demo video, 3 minutes 4 seconds long, I asked whether anything was wrong, clipped or inconsistent. It found four real problems in the cut I was about to publish: a beat that played twice, a dissolve where two takes and both caption bars overlapped, a blur applied in one take of a screen and not the other, and the recorded app filling only about a third of the frame. Every one checked out against frames pulled from the file. On *Thirst*, the storyboard reel for a short film I am making, it caught a costume break I had missed outright: the boy's shirt is striped when he falls, plain white when he walks home and striped again in the newspaper photograph.
+
+Those are hits. The two kinds of error from this chapter were both there too.
+
+It missed things. The reel has a register of known drawing defects. Three of the four on it survived Glimpse's pass. It also flagged the camera arrows and page numbers as faults, which they would be in a finished film. On a storyboard they are the point.
+
+And it flagged things that were fine. On two of my quote cards, tested one at a time, it complained. On the first it said the logo was a clipped misspelling of the brand and backed that with confirmation it said it had found on the publisher's other cards. The logo was correct and that confirmation did not exist. On the second it called an overlap in the logo a defect. The overlap is the design. Then I sent all five images in one message with the same question. It found the one real defect, a tagline clipped at the right edge of a site card, and cleared the other four. I do not know why single images did worse than a batch. I only know what happened.
+
+Inside answers that were otherwise right it also misread small things. A lens called Forethought came back as Foresight. "75% recommendation confidence" came back as 70%. If I had pasted its transcript into a caption I would have published two wrong details with full confidence.
+
+The final scorecard was good: 46 out of 50 on images, 11 of 12 on the demo videos, 10 of 10 on the reel. That is exactly why this chapter matters. A reviewer that is right most of the time makes its false alarms persuasive. My working rules now are three. Use it as a first pass before a person. Treat every defect claim as something a person confirms before anyone acts on it. And keep a list of the defects you already know about, because that is the only way to count what it missed.
+
 ## At your desk: five cases it will get wrong
 
 Pick any sorting rule you rely on, AI or not: the spam filter, the email rule that files messages, the tool that scores leads, the shortlist an AI tool gives you from a pile of CVs.
@@ -179,6 +209,22 @@ The Daily Fable is a clean example of the third kind. On 12 June the model it ca
 
 The script names exact model versions (claude-opus-4-8, claude-sonnet-4-6, claude-haiku-4-5-20251001) rather than general aliases. That means the models will not change under it without a deliberate edit, which is good. It also means that when those versions are retired, the script will stop working on a known date rather than a surprising one. Both are better than not knowing.
 
+## From my notebook: a map that fell apart in a week
+
+On 30 July I published a test of OpenWorker, the desktop "AI coworker" app from Andrew Ng's team. I drove it with my own script, auto-approved every permission and ran its test suite: 889 tests passed in 26.5 seconds. One finding stayed with me. The agent had a web search tool and never once used it. My verdict was "promising codebase, not a ready product".
+
+In December I worked through DeepLearning.AI's short course on agent harness engineering, which builds on an OpenWorker SDK. Before writing it up, I sketched a quick two-by-two of thirteen agent tools: ready to use on one axis, build your own agent on it on the other. I put Claude Code and Codex in the corner marked both, Cursor and Antigravity among the ready agents, and the frameworks among the harnesses.
+
+I had drawn it before checking anything. Then I read each vendor's documentation, on 8 and 9 December, and the sketch fell apart. Cursor had released an SDK in public beta on 29 April. Google had shipped a Python SDK on the same harness as its Antigravity IDE. The Codex command-line tool and SDK were open source and could point at local models. OpenCode ran as a server with its own SDK. Five of the seven tools on my map that you could use out of the box now also sold their engine. The ready-agents corner was nearly empty. My first draft had also marked Antigravity as running only Google's own models. It does not, and I corrected the map after checking each vendor's model page.
+
+That is drift of the first kind in this chapter: the world moved while my picture of it stood still.
+
+The second kind was closer to home. The course's SDK turned out to be a different engine from the app I had tested in July: Rust with a TypeScript client, not the Python engine inside the desktop app. Its own documentation says the two do not share an engine. So my July verdict stood for the desktop app and said nothing about the SDK, good or bad. A reader who had kept my July line in their head would now be applying it to the wrong product. I wrote a correction of scope into the December piece rather than let the old verdict travel.
+
+The July finding about the unused search tool did travel, and it points to the re-test this chapter asks for. The fix I described looks like this. Write 20 prompts where a search is the right move and 20 where it is not. Run all 40 through the agent, read the traces and count how often search fires when it should. Change one thing, such as the tool's description or the model, and run the same 40 again. That small fixed set is what lets you tell whether the agent has got better, or whether the world under it has changed.
+
+Two habits came out of it. Every claim about a tool in my notes now carries the date I checked it. And when I re-test, I first ask whether I am testing the same thing I tested last time.
+
 ## At your desk: a monthly re-test
 
 Put a repeating reminder in your calendar for the first working day of every month: "Re-run the ten." On that day, take the ten-example set from chapter 2 and run it through the tool you use, with your current brief. Compare with last month. Did anything change? Is anything in your living brief (chapter 4) out of date?
@@ -242,6 +288,22 @@ The fable's answer is not to remove the agent. The merchant returns and works al
 My own example is smaller than a client's and it was my own number. In the first three weeks of working with Instinct, the agent averaged 50 commits a day to its journal. It looked like diligence. The September review compared my habits with those of the strongest AI users it could describe and found I trailed in three: keeping the agent on a few workstreams (about 20 subjects in 16 days), replacing twice-broken rules with automatic checks, and measuring results rather than commits or files shared.
 
 Commits were the clerk's sales figure. They measured activity, and activity was easy to raise. The guardrail I approved was a second kind of number: a Results table at the top of the journal with one outcome per priority workstream, refreshed with every update and shown in a weekly snapshot. By November the agent was making 14 commits a day, and our chat had fallen from 347 messages a day to 145. I was not getting less done. I was being shown less of the doing.
+
+## From my notebook: the login count
+
+When a founder tells me their AI rollout is going well, the evidence is almost always a login number. Sixty per cent of the team opened the assistant this month. I ask a different question: how many people stopped doing something by hand because of it? Most founders do not know. Nobody tracks that number, because it is harder to pull than a login count, and the login count is the one the vendor's dashboard hands you for free.
+
+That is this chapter's clerk in a new uniform. Logins are the target. Value is what the target never measures.
+
+Two unrelated datasets I tracked this year show the same shape. Vasuman, who runs Varick Agents and implements agents in large enterprises, described it in August: across rollouts of fifty people or five thousand, roughly 5 to 10% become real power users, about 20% use the tool a couple of times a day for modest value and around 70% never touch it. A dashboard calls that adoption, because a majority logged in at some point. At one enterprise with an eight-figure licence, about 10% of seats burned about 90% of the tokens. Separately, engineering data from Jellyfish found that the heaviest users were roughly twice as productive but used about ten times the tokens. Two sources, no shared data, the same curve.
+
+The usual fix is a prompting workshop. It raises awareness, not craft, and the people who are already fast have little reason to close the gap, because the gap is their advantage. So a workshop is the wrong first spend.
+
+What works is narrower. Jerry Liu of LlamaIndex splits deployment work into three steps: define the business problem, turn it into a rubric something can check, then improve the workflow until it clears the bar. The third step is increasingly something a model can iterate on. The second stays human. Put that together with the barbell and the fix is clear. Pick one process the business actually cares about and define what "done well" means precisely enough to check.
+
+For a small Indian business that usually means starting a step earlier than the enterprise advice, because there is no big system of record to plug an agent into. Half the "system" is a shared spreadsheet and a WhatsApp group. Take receivables follow-up. "Done well" is not "someone sent a reminder". It is every invoice fifteen or more days overdue flagged within twenty-four hours, a follow-up drafted in that client's usual tone, and an escalation only after two nudges go unanswered. Write that down and a junior colleague or a model can check whether last week's run cleared the bar.
+
+Then track the number that replaces the login count: what share of that one process is manual, what share is hybrid and what share runs in the background. That is a target with its guardrail built in, because it can only rise if the work is actually being done well. The login count was never wrong. It was answering a question nobody needed answered.
 
 ## At your desk: the target and what it must never cost
 
@@ -308,6 +370,20 @@ There is a second, quieter cost. Juniors learn a craft by doing the routine part
 When I built the pipeline for my newsletter, *The Director's Cut*, in March, I automated the reading, the curation and the delivery, and kept one step by hand: I read every draft, adjust the framing, cut what does not land, build the campaign and press send. I wrote at the time that automating that step away would save twenty minutes and cost something harder to measure.
 
 It paid for itself before the first issue went out. While rebuilding the email so it would survive Gmail and Outlook stripping its styles, the unsubscribe link disappeared in the restructure. Every automated check I had was happy: the email rendered, the layout held. I caught the missing link on my second test send to myself, because I read it as a subscriber would. In the Gandhi Jayanti film I describe in chapter 16, the same habit caught a sun drawn across the Mahatma's moustache in the last frame of the making-of reel. Somebody has to watch the final cut.
+
+## From my notebook: the hire that never happens
+
+On a Telugu film set the assistant director keeps the continuity sheet, chases call sheets and remembers which hand the hero held the glass in three shots ago. It is tedious work, and it is how the industry has always made its directors. You learn to see the whole film by doing its small parts next to someone who already can.
+
+In November Anthropic published "Working with AI", 66 interviews across 58 companies, from dentists and trucking firms to hedge funds and law firms. I read it looking for layoffs. At only two of the 58 had automation fully removed a position and cost someone a job. Ten were hiring more because of AI. But roughly two-thirds said they were hiring less. One interviewee put it in a line I keep quoting: "We may not be firing, but we're not hiring." Anthropic's own internal figures, published a month earlier, show the same thing from the inside. The junior share of its technical hires fell from 27% to 9% while the company tripled in size.
+
+The report's sharpest scene is a law firm. Once AI could write first drafts of certain documents, associates no longer needed to. The firm asked the question this chapter is built on: without writing, how does an associate learn to tell a good draft from a bad one? Its answer was to pair them. Junior lawyers take the AI draft and mark it up with a senior attorney, side by side. The drafting moved to the machine. The apprenticeship survived.
+
+I should declare an interest. Directing Business is the extreme case these studies describe: one founder, no staff and AI doing work a small team would otherwise do. I track my screen time with Dayward, a tool I built on the open-source Dayflow. Over thirty days to 24 November it logged about 215 hours. Claude was on screen for about a third of that and 40% of the time went to engineering and product work. I trained as a mechanical engineer and ran digital media at a news channel. I am not a software developer, and a year ago the product work I now do with a three-part AI team would have needed a small agency.
+
+The uncomfortable part is this. A firm of one also hires no juniors. Nobody learns the trade by keeping my continuity sheet. I am, in a small way, part of the trend I am describing.
+
+That is why this chapter's exercise asks you to keep one task a week by hand, and why the organisational version asks people to learn the craft before they supervise the tool. The judgement every one of these reports calls the new bottleneck, someone who can look at a draft or a projection and know whether it is right, is built by doing the work the machine now does. If you remove the doing, plan where the learning goes. The law firm's pairing is the cheapest plan I have seen.
 
 ## At your desk: one task a week by hand
 

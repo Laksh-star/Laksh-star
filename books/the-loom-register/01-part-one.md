@@ -43,6 +43,22 @@ It is poor in one way that matters. It never says what the fable should not be, 
 
 I had read each fable on its own morning and enjoyed it. It took reading all of them together to see the grey.
 
+## From my notebook: the cards it would not turn over
+
+In Kamal Haasan's *Pushpak* (1987) nobody speaks for the whole film. You follow the con by watching hands, eyes and a pause at a doorway. Miss the gesture and you miss the plot. I thought of that film in February, when Anthropic published its AI Fluency Index, because the study is about what users do in a conversation rather than what the model produces.
+
+The team scored 9,830 Claude.ai conversations against eleven behaviours in four groups. **Description** is how clearly you brief the task. **Delegation** is how you divide the work and set terms. **Discernment** is how critically you read what comes back: asking for reasoning, spotting missing context, checking facts. **Diligence** is how you refine. The headline was flattering: 85.7% of conversations showed iteration. The detail was not. Only 30% of users set terms for the collaboration at the start. And when the AI produced something polished, a formatted document or working code, users got better at stating goals and formats (up 14.7 points) and worse at everything that questions the answer. Identifying missing context fell 5.2 points, fact-checking 3.7 and asking for reasoning 3.1. The better the output looked, the less people looked at it. Anthropic calls it the artifact effect.
+
+I wanted to practise the weak muscle rather than read about it, so I built a small game, twice: once as a Claude artifact that runs inside the chat, once as a Next.js app built with OpenAI's Codex. Both are public as the AI Fluency Gym. One part scores any transcript you paste in, reading only your own messages and quoting your words back as evidence. The part I care about is the Challenge Arena.
+
+In the first challenge a founder claims AI agents cut operating costs by 40%. The AI in the game will discuss the claim, elaborate on it and help you build a presentation around it. Locked on screen are hidden context cards. They open only when you ask a question that points the right way. One says "operational costs" was defined to exclude the three largest cost centres. One says the baseline month was unusual. One says a renegotiated vendor contract accounts for half the saving. Ask nothing and the 40% stands. Ask well and it shrinks to something modest in a narrow, chosen context.
+
+The second challenge is a CMO's brief: "make the brand feel more premium using AI". The instinct is to start producing. Behind the brief sit a split audience nobody mentioned, missing brand guidelines, an impossible timeline and the real KPI three layers under the stated one. None of the cards are trick questions. They are the context that is always missing when someone hands you a confident claim or a vague mandate.
+
+In the scoring I gave Discernment 34% of the weight and the other three 22% each. Description and Delegation can be learnt from templates, and Diligence becomes a habit once you know to iterate. Discernment is the one polished output switches off. I also added one number, the Artifact Bias Index: the average of your Description and Delegation scores minus your Discernment score. Below 7 is balanced. From 7 to 14 the pattern is appearing. At 15 or above you are briefing well and accepting what comes back. It is a coaching lens, not a certification, and the app says so.
+
+The loom in this chapter's fable lacked one fact that lived in the weaver's head. The game turns that round: the machine holds the fact and waits to be asked. Real work has both kinds of gap. Some context is in your head and has to go into the brief. Some is in the data, the definitions and the baseline, and you only get it by asking. That is why the brief below has a line for facts the tool cannot know. I now add one more line of my own: two or three questions I will put to the answer before I trust it. Writing them down before the answer arrives is the cheapest protection against the artifact effect I know.
+
 ## At your desk: write a one-page brief
 
 Pick one task you hand to an AI tool at least once a week. A client update, a meeting summary, a first draft of a proposal, a reply to a common question. Then write a brief for it, once, and keep it.
@@ -122,6 +138,26 @@ My own agent taught me the same lesson with numbers. On 27 September, Claude rea
 
 One of those sentences asked Instinct to start every task with an estimate of time and a note saying whether it needed me. The share of its messages carrying both ran 8.7 per cent on 18 September, decayed to 1.0 per cent by 23 September and climbed back to 11.4 per cent only after my third reminder. An instruction is a hope. A test is a check. The fable archive and my agent failed in the same way, for the same reason.
 
+## From my notebook: the edit that played well in the editing room
+
+In October Google Research released Harness², an open-source framework that improves the system around an AI agent rather than the model: its instructions, tools and scripts. Its loop is the one studios use to rescue a troubled cut. Propose alternative notes. Screen them by running the task again. Assemble a final version from what the screenings showed. Keep a notebook of lessons for the next film. The authors report gains after a single step on three professional benchmarks. My question was narrower: could it improve one step of my own work?
+
+The step was the keyword scorer that triages my saved reading every morning. It is a plain Python script, not a language model. For each item it picks one of five topic areas and decides whether to shortlist it for my briefing, keep it or archive it. Everything ran on copies. I took a 45-day snapshot, removed my own auto-generated digests and the duplicates, and was left with 1,449 items. My copy of the script matched the live one on every item.
+
+Then the first problem. To know whether a change helps you need an answer key, and my reading behaviour could not be one. Of the 549 items in my feed I had opened 13. The archived items were unread because the old scorer had archived them, which records what the script did, not what I wanted. So I built a small labelled set: 60 items, 20 each from what the scorer had shortlisted, kept and archived. Thirty for development, thirty held back. I should be plain about the labels. After a glitch in my labelling page the AI assistant running the experiment labelled all 60, with a reason for each. It finished them more than five hours before the editor produced its change, and the editor never saw a label. That is a careful stand-in audience, not me.
+
+Getting it to run took most of the day, and most of what broke was my own setup. A command failed while the tool reported success. A missing dependency looked like indecision. My permission rules used absolute paths and the tool matched them relative to a different root, so every edit was silently denied. I narrowed the test to one editor stage and one run of whatever it produced.
+
+The editor made two changes. Multi-word keywords had to match as whole phrases, because "ai agent" was also matching inside "ai agents". And "newsletter" became a banned keyword, because items were drifting into my Personal Brand topic just because the word appeared in their web address. I would have approved both in a review.
+
+The held-back set disagreed. Of the 12 held-back items the labels marked for my briefing, the original script caught 7. The edited version caught 3, and moved three of the twelve into the archive. Decisions fully right fell from 11 to 8. I had written five thresholds down before the run. The edit failed four of them and passed the fifth only because it shortlisted less of everything. Under strict phrase matching, a piece about "AI agents" no longer earned credit for "ai agent", so relevant items fell away.
+
+The lesson I did not expect came from scoring each change on its own. On the development items the phrase rule alone was worse, 13 down to 12. The newsletter ban alone was better, 13 up to 15. Bundled together they scored 14, a shade better than the original. The good note hid the bad one. A single combined score would have let the regression through, even on the items the editor had worked from.
+
+The whole pilot cost $2.02 across 14 model sessions. For my triage I decided against pursuing it for now: the script is simple, its known faults are directly fixable, and I do not yet have a trustworthy audience. A few targeted fixes and a small labelled set will do more for the money.
+
+Two rules from that day sit under this chapter's exercise. Hold some examples back from whoever is improving the system, human or machine. And score every change on its own, not only the final cut.
+
 ## At your desk: build a ten-example set
 
 Take the task you wrote a brief for in chapter 1. Collect ten real examples of it: past emails, summaries, drafts. Use real ones, with private details removed.
@@ -189,6 +225,24 @@ The same limits would be tight for a real agent, and that is the point. It is fa
 Instinct, my personal agent, has wider reach than the fable script and so needs firmer gates. On 9 November I approved a read-only inspection of the admin screens on one of my WordPress sites. Partway through, the agent clicked a button that said "The email is correct" on an administration-email confirmation screen. Nothing was edited. Its first report called the click a neutral confirmation and said nothing had changed.
 
 That framing was the real problem, and it was corrected the same morning. The journal now carries the rule in one line: read-only means navigation and inspection, not confirmation buttons that assert an account value, even if no field is edited. Stop at that screen and ask. In my December review, this family of slips, acting without a fresh go, was still marked Recurring, but every November case had been logged by the agent itself rather than caught by me. That is progress of a kind. It is not yet a gate the agent cannot walk through, and chapter 11 is about why that difference matters.
+
+## From my notebook: the button the agent does not get
+
+In a cutting room the assistant editor does most of the work. They pull selects, sync sound and sometimes cut a whole scene. What they do not have is final cut. That sits with the editor or the director. The assistant's job is to make the decision easy to make well, not to make it.
+
+This year I built the agent version of that arrangement on my own fork of OpenCut, the open-source video editor. I added a bridge that lets an AI agent inspect a video, propose an edit and hand it to a person for review. It offers the agent fourteen tools: inspect media, validate an edit plan, build word-timed captions, render a short preview and so on. Rendering a final clip is not one of them. That lives behind a separate endpoint that fires only after someone approves inside a review screen.
+
+What the agent produces is a plan, not a video: a JSON document of source in and out points, speed, volume and caption tracks. The plan is checked against a schema before any render starts. Duplicate clip names, missing files, timestamps past the end of the source and overlays that escape the frame are rejected outright. The agent's whole contribution to the final file is that document. Preview, revision, approval and render happen outside its reach.
+
+The review screen has a six-step path: select, save, captions, preview, approve, export. A fast preview has to succeed on the current revision before the approve button even switches on, so nobody can jump from an untested plan to a finished export. Every revision, note and approval goes into a log that can only be added to.
+
+The safety work took more effort than the editing. Every file path is checked against one configured folder before use, and paths that climb out of it are refused. The video tool is called directly, never through a shell command. Previews and renders have a length cap. The approval endpoint listens only on the machine itself and allows one render at a time. The only data that ever leaves the machine is the audio sent for captions, and only when an outside provider is chosen and a separate flag says the upload is approved. There is no publishing path at all. That was a deliberate cut. Getting the agent's judgement right and getting a person comfortable handing it unpublished footage were already two hard problems.
+
+I ran it end to end on a real twelve-minute recording, a 1986 television interview with Swami Ranganathananda. The agent transcribed about 1,800 words, picked two source ranges built round one analogy in the talk and proposed a sixty-second cut with eight caption cues. I checked the ranges against the footage and approved it after a revision or two, mostly to confirm features worked as claimed. The bridge rendered the file. I checked it with a media inspection tool and recorded its fingerprint, so the file on disk could be matched to the plan I approved. Automated checks back it up: 38 unit tests on the schema, path security, revisions and render settings.
+
+It is a single-author draft on my own fork, not upstream OpenCut, and the numbers are mine, not an independent review. But the design fits in one sentence, and it is the sentence this chapter is about. The agent can propose anything. Only a person can approve final.
+
+The same line works for an agent that drafts an email but cannot send it, refactors code but cannot merge it or prepares a payment but cannot release it. When you write the stop rule below, start with the button. Name the one action that makes the work permanent and give it to a person.
 
 ## At your desk: give one agent a stop rule
 
@@ -260,6 +314,22 @@ So the practical habit is simple. Keep your standing instructions in one living 
 The Daily Fable has no memory at all. Each morning's call starts from a clear desk: the same instruction, the theme for the day and nothing else. It does not know what it wrote yesterday or that it has written "The Weaver and the Loom" nineteen times already. That is exactly why it wrote it a twentieth.
 
 The fix is a single line: put the last thirty titles on the desk and ask for something different. The next chapter's interlude is about what happens without it.
+
+## From my notebook: when I was the continuity supervisor
+
+From 13 November I built a small app on the side, in Claude Code sessions. The main session ran for eleven days and by the end carried about 3,50,000 tokens of context. Around it I opened separate sessions for jobs that did not belong in it: a review on 15 November, an evaluation the same afternoon, a fix for a failing test on 25 November, a feature review from 29 November to 1 December.
+
+The work was good. The handovers were mine. Two of those sessions ended with instructions to me: start a fresh session, pick this environment, attach the same files again and paste this first message. I kept a logbook page so each new session could catch up. I was the first assistant director and the continuity supervisor. The model was a capable crew that forgot the call sheet at the end of every day. That is this chapter's desk, cleared every morning, and I was the one carrying the papers back.
+
+On 17 September Anthropic had redesigned Claude projects: threads that do the work, a coordinator that directs them and a shared memory every thread reads and writes. On 5 December I tried it on writing. I made a project called Writing Style with no files and default settings, and typed one request, typos included, asking it to read my recent Medium articles and work out a style that does not read as machine-written.
+
+The coordinator replied in six seconds and opened a thread. The thread posted a five-step checklist, found my Medium profile through my own website and read six articles in full. Five minutes and thirty seconds after my request the guide was finished. Then the part that matters for this chapter. When I asked for an article half an hour later, a second thread started. It already knew my Medium handle, which browser was signed in and the rules of the guide, because the first thread had written them into project memory. Before drafting, it asked me which of three angles I wanted. I did not brief anyone twice.
+
+Two limits came with it. My articles are for members only. The browser inside the Claude app was not signed in and saw only the first section of each piece, and the cloud sandbox was refused by the site. The thread switched to Chrome on my laptop, where I am signed in. With the laptop asleep, the same request might have produced a guide from six half-articles. And nothing became reusable until I tapped save on the skill card, eighteen minutes after it appeared. I count that as good design. Threads keep working after you close the laptop, but they cannot finish a step that waits on you.
+
+Looking back at both, speed was never the difference. The side-app sessions were fast too. The difference was where the memory lived. In one case it lived in my logbook and my pasting. In the other it lived in a written file the next thread read before it started. Neither is the model remembering. Both are somebody putting the right papers on the desk.
+
+That is what a living brief is for. If you work in plain chats, the brief is your logbook, and you paste it. If your tool keeps project memory, the brief is still yours: read what it wrote down, correct it, and treat it like any other document someone will act on.
 
 ## At your desk: keep a living brief
 

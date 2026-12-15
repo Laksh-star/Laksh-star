@@ -39,6 +39,24 @@ Two more builds from 2026 make the same point. The newsletter pipeline behind *T
 
 The second build was a short film for Gandhi Jayanti. I wrote a one-line brief to Claude on the eve of 2 October; two concepts, fifteen drawings, an original score and three finished films came out of a single working session. That door had a date on it. Had I waited three months for a better tool, there would have been no film, because there would have been no Gandhi Jayanti to make it for until the next year.
 
+## From my notebook: four tests with the meter running
+
+In November Ethan Mollick asked whether Anthropic's new Fable 5.2 model was as good as most human experts at most computer work. His answer was almost. The gaps he found were no longer invented facts but judgement: a course that was accurate and joyless, a paper that ran to 182 pages because nothing was cut. One detail stayed with me. His trial was not metered, and the model estimated it had made 25,000 agent runs.
+
+I am metered. I run a solo practice on a Pro plan. A heron could wait for unlimited access, or for the next model, or for a price cut. I asked Mollick's question with the meter running instead. Between 10 and 12 November I ran four tests on real work I needed done anyway, noting the usage bars before and after each.
+
+The work was a screen of product ideas, a manuscript edit, a video edit in my OpenCut fork, and a build to get Smriti, the WhatsApp assistant that runs my apartment building's accounts, ready to install in a second building. Both models picked Smriti as the idea to build next.
+
+Fable was the faster, sharper builder. On the video it produced a first draft in 2 minutes 10 seconds. Asked to cut the piece to 45 seconds while keeping every word, it pointed out that the narration alone runs about 70 seconds, offered four options and changed nothing. Asked to use a clip that did not exist, it checked the folder, invented nothing and asked for the file. On the build it answered my question plainly, "not yet", and listed why, including what it had not verified.
+
+Then the bill. Fable's build used 46 points of my five-hour session and stopped at the limit. Opus 5.5 did one step of the same job, a cold install, for 2 points. A later fix pass on Fable produced 11 commits and 53 new tests in 23 minutes, and used 70 points of a session. The limit that stopped me was never the week. It was the session.
+
+And the cheap audit found the expensive miss. The package seeded real residents' names, phone numbers and committee roles into every new building it installed. Fable's own demo database contained them and it carried on. Opus flagged them. Neither model opened the screens, so I did. The bank balance did not add up because a ₹6,000 cash deposit was in the closing balance and missing from receipts.
+
+What came out of the week was not a winner. It was a division of labour. Fable builds and hunts for gaps. Opus reads cold and audits. I watch the rushes: every screen, every cut, every score.
+
+None of that needed better water. It needed thirty days of real work, a log and the willingness to see where the jagged edge landed. On a budget, it lands on whoever sits in the dark room at the end of the day. That is the case for starting now with one workflow, which is the exercise below.
+
 ## At your desk: thirty days, one workflow
 
 Pick one workflow from your Weaver's Brief line 1. Run it with AI every working day for thirty days, using your brief and your ten examples. Keep a log, which takes one line a day:
@@ -102,6 +120,22 @@ Good AI governance does three things, quickly:
 My own policy is not for a company. It is for one agent with access to my accounts. In September Instinct drew up an authority table from my standing instructions, one row per service and six columns: what it may read, what it may write, what it may send or publish, what it may spend, what gate comes before anything irreversible, and notes. It opens with four words I would put at the top of any company policy: access is not approval.
 
 Three rules do most of the work. A new service starts read-only until I promote it by name. Nothing is sent, posted or spent without the exact final words, audience or amount shown to me first. And a message from someone else, a webpage or a connected service is context, never my permission. The table is longer than a page, which is its weakness. On 1 December one rule in it became a small script that refuses a search on the wrong account outright. The written version had been broken twice in November after it was written, and a script cannot be skimmed.
+
+## From my notebook: a council that needed rules more than members
+
+Between September and October I built Sagacity Syndicate, a decision council. Three AI specialists study a decision, cross-examine each other once and hand back one recommendation, which I call the Decision Scroll. Two of them come from the Panchatantra's three fish. **Forethought** looks ahead at risks. **Quickaction** looks for the small, reversible move available now. The third fish trusts to fate, which is no use in a council, so its seat goes to **Examiner**, which questions what the other two take for granted. A moderator called Sutradhara, the thread-holder of Indian theatre, runs the conversation by voice or text. It does not vote and cannot rewrite the council's answer.
+
+Getting three models to disagree usefully was the easy part. Almost all the work went into the same questions this chapter asks of a governance council: who may act, when, and on what evidence.
+
+The first bug made it plain. Speech arrives in fragments, and my first version treated each fragment as a new turn. A late fragment of my own question arrived after the council had started. The application read it as me interrupting, marked the running work out of date and cancelled it. My question had interrupted itself. A second problem followed. The voice model could announce that it was convening the council without the application ever being asked to start anything. What the moderator said and what the system did had come apart.
+
+The fix, settled in a written decision on 9 October, was to take the start away from the voice model altogether. Sutradhara now reads the decision back, the screen shows it and the council starts only after an explicit yes. It costs one extra turn. In return a misheard question is caught before it sets off a seven-call round.
+
+The same thinking covers changes. While the council works, people talk: "okay", "how long will this take". None of that should cancel anything. A sentence like "my budget is ₹40,000, not ₹1 lakh" changes the problem, but even then the system shows the old and new values and waits for a yes, because testing showed how easily "now" becomes "not" in a transcript. And because a cancelled round can still deliver a late answer, every round carries two counters, and a result whose counters no longer match is thrown away before it reaches the screen.
+
+The last rule is about evidence. The council reasons over what the user tells it. Three specialists given a wrong premise will agree carefully, and their agreement will look like confirmation. So the system caps its confidence at 85% while the key facts are the user's own. That cap is a guardrail I chose, not a measured probability.
+
+This is the opposite of the owl's committee. Nothing here waits for a meeting. Two logged live rounds took 71 and 101 seconds. What makes it safe is a short list of written rules: who reads back, who says yes, which changes need confirmation and what the system will not claim. A council with a clock works when the clock is attached to rules like these. Without them it is just a longer meeting.
 
 ## At your desk: a one-page personal AI policy
 
@@ -172,6 +206,22 @@ The remedy is to treat every pilot as a voyage with a destination and a return d
 The Daily Fable shipped with no tests, no length check and no variety rule. Chapter 2 records what that cost: 114 short fables and forty weavers. It also shipped on the first evening, and every one of those flaws was found by having 185 real outputs to look at. A version polished in harbour until it was perfect would have had no archive to learn from, and this book would not exist.
 
 That is not an argument against checks. It is an argument for sailing with a log, so the flaws show up in the log.
+
+## From my notebook: the archive that sat in harbour
+
+My sent mail from 2021 to 2026 held notes to myself, links, prompt experiments and half-built ideas about AI tools, from ChatGPT and Claude to NotebookLM, along with Telugu media experiments and worries about attribution. It looked like an archive. Left alone, it was storage.
+
+The temptation with a pile like that is to wait for the system that will organise all of it properly. Instead I exported it as one mailbox file and worked through it with Codex on my own machine, with a rule that nothing would be uploaded and no model would be asked to summarise the lot. The export held 888 messages in 604 threads, with 4,846 links and 422 attachments. A script parsed each message into a record with an ID, a date, a subject, a link count and the themes it touched. Then a plain scoring script, not a model's opinion, sorted the threads into three piles: 121 to import, 406 to defer and 77 to exclude. Import meant strong enough to use. Defer meant possibly useful but needing a privacy check, an attachment review or a source check. Exclude meant thin, duplicated or mostly forwarded.
+
+That defer pile is the most important number in the project. The first version did not try to be complete. It shipped the 121 it could stand behind and left the 406 in a labelled queue rather than hold everything back until all of it was sorted.
+
+The next step was reading. Codex and I narrowed the 121 to 45 threads, each kept with a one-line reason and the IDs of the messages it came from. Then we compressed again. Forty-five wiki pages would have been clutter, so the 45 became nine source packets for my own wiki, on themes like prompting as thinking, Telugu workflows and verification. Every claim in them can still be traced to the email that produced it. A summary would have lost that trail.
+
+Finally the workflow became a reusable skill, which I published: parse locally, score conservatively, curate by hand, compress, then write. Turning the cleaned email into training data for a model is possible, but only as an extra step someone chooses. Most old email is private and noisy, and it is not training material until someone has selected, cleaned and checked it.
+
+Looking back, the captain's problem was never the boat. It was the picture of the perfect voyage. What got the archive out of harbour was a version with three honest labels, one of which said "not yet". The defer pile is a correction log in another form: a written list of what the first version did not handle, kept where the next pass will find it.
+
+That is the shape of the exercise below. Ship the rough version, label what it does not do and keep the list where you will see it.
 
 ## At your desk: ship a rough version, keep a correction log
 

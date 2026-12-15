@@ -39,6 +39,20 @@ The film I learnt most from this year was a tribute for Gandhi Jayanti. My brief
 
 The first portrait was a pleasant elderly man in round glasses. It was not Gandhi. The head was too pointed and the moustache read as lips; a wider dome, larger ears and a moustache of short bristles fixed it. Later I watched the finished making-of reel and saw the saffron sun sitting across his face like a cap. I flagged it. Claude diagnosed it and waited for my go before re-rendering. The machine drew every line. The decisions in between, which concept, what does not look like him yet, what is wrong with the last frame, were mine, and the article I wrote about it lists who did what.
 
+## From my notebook: eight scripts, eight different films
+
+*Drishyam* began in Malayalam in 2013, with Georgekutty, a cable TV operator who builds his family's alibi from the films he watches. Then it travelled. In Telugu he became Rambabu, in Tamil Suyambulingam, in Hindi Vijay Salgaonkar. Each remake kept the alibi and recast the man around it. Nobody calls those films translations.
+
+On 8 December Google added comics to Gemini Notebook, the tool most of us still call NotebookLM. Two days later I ran it on eight notebooks: my book *Directing Business*, my short story *Thirst*, the Vyadha Gita, the story of Garuda, 35 Telugu discourses on Adi Shankara, a bank's public home loan page, a culinary notebook and a notebook about my own work. Eleven comics came out, 70 pages in all.
+
+It does not summarise. It adapts. Given my book and asked for a young entrepreneur's journey, it gave me Aarav in English, Karthik in a kirana store in Telugu and an office worker called Aarav Verma in Hindi. Three heroes and three first scenes from one script and one prompt. For *Thirst*, a story about a colony whose tap has been dry for years, I asked only for storybook covers with credits. The first page showed the dry tap with a long row of coloured pots beside it. The last showed the same tap at dusk with one steel pot left. I never asked for that mirror. It was the strongest page in the test.
+
+The other side of adaptation is what it changes without saying. The Shankara comic was a clean English explainer made from hours of Telugu speech, and one caption credited a line to "Shankara's Sastra Prakashika", a title I could not find. The nearest real text is *Svatma Prakashika*. The bank comic followed a first-time buyer through the loan process neatly, showed only the path where everything goes right, and drew the bank's name and logo onto a letter and a laptop screen. I blurred it before publishing. And sharing a comic by link means sharing the notebook, sources included. For my book that would have handed out the full PDF, so I downloaded the pages instead.
+
+The credits on *Thirst* came out right: "Adapted from the short story by Lakshmi Narayana .U" on the first page. That line is the disclosure this chapter is about, and the tool wrote it only because I asked.
+
+So the rule I took into this chapter's exercise is the producer's rule. When you make something with AI, say how it was made, in words a reader understands: adapted from what, drawn by what, checked by whom. Then check it the way a remake should be checked. The machine shoots the first cut. It does not know which part of your material cannot move. That stays with the person whose name is on the credits.
+
 ## At your desk: make one small piece, and say how
 
 Make one small piece with an AI tool this week: an illustration for a slide, a short jingle, a cover image for a post, a 15-second video. Keep final cut: generate several, choose one, change it.
@@ -167,6 +181,18 @@ The fable's audience leaned forward for the honest fear, not the tigers. Teams d
 ## From the set
 
 This book exists because I read 185 fables at once and noticed a machine repeating itself. The noticing was not automated. Neither was the decision to print the repetition rather than hide it, or the decision to count the words and publish that the brief had been ignored for six months. Those were small acts of holding the lantern to my own face: the Daily Fable was my experiment, and its flaws are mine.
+
+## From my notebook: the move that was mine and the model's
+
+On 5 December I asked a Claude project to read my recent Medium articles and write me a style guide that would not read as machine-written. Five and a half minutes later it had read six articles in full and produced one. Its most useful finding was not flattering.
+
+My articles already avoided the usual AI vocabulary. But one of my favourite moves, the sentence that says "That is not X. It is Y.", is also one of a language model's favourite moves. It counted five in a single article. The guide now allows one per piece. That stung, and it was right.
+
+I keep coming back to that finding because it sits exactly on this chapter's line. A habit I thought of as my voice was, at least in part, a pattern the machines share. Was the sentence mine because I wrote it, or theirs because they write it too? I do not think there is a clean answer. What I do know is that noticing it, and deciding what to keep, was not something the model could do for me. It could count. Whether to cut was mine to decide.
+
+The same is true of how I sign my work now. The article about that project ends with a declaration: the second thread drafted it in my voice skill, and I edited it before publishing. My test of Elorian's Glimpse says an AI assistant wrote the test plan, ran it and drafted the piece from its records. The Sagacity Syndicate piece says it was prepared with AI assistance and reviewed by me. Writing those lines is uncomfortable, a small version of holding the lantern to my own face. It is also the only honest way to put my name on the work.
+
+The machines can draft the fable, the article and the style guide. They can even tell me which of my habits are theirs. What they cannot do is decide which story I am willing to stand behind and say, in public, how it was made. That is the part of the work this chapter asks you to keep.
 
 ## At your desk: write your own fable
 

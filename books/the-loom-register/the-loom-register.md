@@ -51,7 +51,7 @@
 
 ### A note on this draft
 
-Every fable quoted in this book is printed exactly as a model wrote it, with its date and teller, and appears in full in Book Two, *185 Mornings*. Every count about the fables comes from the public archive at github.com/Laksh-star/Laksh-star and was taken on 14 December 2026. Where a chapter needs a figure from my own logs that is not yet in this draft, the gap is marked **[TK: ...]**, the publishing mark for "to come". Nothing marked TK has been guessed.
+Every fable quoted in this book is printed exactly as a model wrote it, with its date and teller, and appears in full in Book Two, *185 Mornings*. Every count about the fables comes from the public archive at github.com/Laksh-star/Laksh-star and was taken on 14 December 2026. Figures from my own work come from my own records: the Instinct journal and its monthly reviews, my Medium drafts and, for chapter 17, a raga check run on 15 December 2026 on the ten songs in the Vemana listening garden. Where a record was missing, the passage says so rather than guess.
 
 ---
 
@@ -130,6 +130,22 @@ That brief is good in some ways. It names a style, a structure and a place for t
 It is poor in one way that matters. It never says what the fable should not be, and it gives the model no memory of yesterday. So the models did what the loom did. For the AI theme, the likeliest fable about automation is a craftsperson and a clever machine, and the likeliest craftsperson is a weaver. Forty of the forty-six AI fables went there. The brief multiplied what it guided (format, length, style) and also what it forgot to teach (variety).
 
 I had read each fable on its own morning and enjoyed it. It took reading all of them together to see the grey.
+
+## From my notebook: the cards it would not turn over
+
+In Kamal Haasan's *Pushpak* (1987) nobody speaks for the whole film. You follow the con by watching hands, eyes and a pause at a doorway. Miss the gesture and you miss the plot. I thought of that film in February, when Anthropic published its AI Fluency Index, because the study is about what users do in a conversation rather than what the model produces.
+
+The team scored 9,830 Claude.ai conversations against eleven behaviours in four groups. **Description** is how clearly you brief the task. **Delegation** is how you divide the work and set terms. **Discernment** is how critically you read what comes back: asking for reasoning, spotting missing context, checking facts. **Diligence** is how you refine. The headline was flattering: 85.7% of conversations showed iteration. The detail was not. Only 30% of users set terms for the collaboration at the start. And when the AI produced something polished, a formatted document or working code, users got better at stating goals and formats (up 14.7 points) and worse at everything that questions the answer. Identifying missing context fell 5.2 points, fact-checking 3.7 and asking for reasoning 3.1. The better the output looked, the less people looked at it. Anthropic calls it the artifact effect.
+
+I wanted to practise the weak muscle rather than read about it, so I built a small game, twice: once as a Claude artifact that runs inside the chat, once as a Next.js app built with OpenAI's Codex. Both are public as the AI Fluency Gym. One part scores any transcript you paste in, reading only your own messages and quoting your words back as evidence. The part I care about is the Challenge Arena.
+
+In the first challenge a founder claims AI agents cut operating costs by 40%. The AI in the game will discuss the claim, elaborate on it and help you build a presentation around it. Locked on screen are hidden context cards. They open only when you ask a question that points the right way. One says "operational costs" was defined to exclude the three largest cost centres. One says the baseline month was unusual. One says a renegotiated vendor contract accounts for half the saving. Ask nothing and the 40% stands. Ask well and it shrinks to something modest in a narrow, chosen context.
+
+The second challenge is a CMO's brief: "make the brand feel more premium using AI". The instinct is to start producing. Behind the brief sit a split audience nobody mentioned, missing brand guidelines, an impossible timeline and the real KPI three layers under the stated one. None of the cards are trick questions. They are the context that is always missing when someone hands you a confident claim or a vague mandate.
+
+In the scoring I gave Discernment 34% of the weight and the other three 22% each. Description and Delegation can be learnt from templates, and Diligence becomes a habit once you know to iterate. Discernment is the one polished output switches off. I also added one number, the Artifact Bias Index: the average of your Description and Delegation scores minus your Discernment score. Below 7 is balanced. From 7 to 14 the pattern is appearing. At 15 or above you are briefing well and accepting what comes back. It is a coaching lens, not a certification, and the app says so.
+
+The loom in this chapter's fable lacked one fact that lived in the weaver's head. The game turns that round: the machine holds the fact and waits to be asked. Real work has both kinds of gap. Some context is in your head and has to go into the brief. Some is in the data, the definitions and the baseline, and you only get it by asking. That is why the brief below has a line for facts the tool cannot know. I now add one more line of my own: two or three questions I will put to the answer before I trust it. Writing them down before the answer arrives is the cheapest protection against the artifact effect I know.
 
 ## At your desk: write a one-page brief
 
@@ -210,6 +226,26 @@ My own agent taught me the same lesson with numbers. On 27 September, Claude rea
 
 One of those sentences asked Instinct to start every task with an estimate of time and a note saying whether it needed me. The share of its messages carrying both ran 8.7 per cent on 18 September, decayed to 1.0 per cent by 23 September and climbed back to 11.4 per cent only after my third reminder. An instruction is a hope. A test is a check. The fable archive and my agent failed in the same way, for the same reason.
 
+## From my notebook: the edit that played well in the editing room
+
+In October Google Research released Harness², an open-source framework that improves the system around an AI agent rather than the model: its instructions, tools and scripts. Its loop is the one studios use to rescue a troubled cut. Propose alternative notes. Screen them by running the task again. Assemble a final version from what the screenings showed. Keep a notebook of lessons for the next film. The authors report gains after a single step on three professional benchmarks. My question was narrower: could it improve one step of my own work?
+
+The step was the keyword scorer that triages my saved reading every morning. It is a plain Python script, not a language model. For each item it picks one of five topic areas and decides whether to shortlist it for my briefing, keep it or archive it. Everything ran on copies. I took a 45-day snapshot, removed my own auto-generated digests and the duplicates, and was left with 1,449 items. My copy of the script matched the live one on every item.
+
+Then the first problem. To know whether a change helps you need an answer key, and my reading behaviour could not be one. Of the 549 items in my feed I had opened 13. The archived items were unread because the old scorer had archived them, which records what the script did, not what I wanted. So I built a small labelled set: 60 items, 20 each from what the scorer had shortlisted, kept and archived. Thirty for development, thirty held back. I should be plain about the labels. After a glitch in my labelling page the AI assistant running the experiment labelled all 60, with a reason for each. It finished them more than five hours before the editor produced its change, and the editor never saw a label. That is a careful stand-in audience, not me.
+
+Getting it to run took most of the day, and most of what broke was my own setup. A command failed while the tool reported success. A missing dependency looked like indecision. My permission rules used absolute paths and the tool matched them relative to a different root, so every edit was silently denied. I narrowed the test to one editor stage and one run of whatever it produced.
+
+The editor made two changes. Multi-word keywords had to match as whole phrases, because "ai agent" was also matching inside "ai agents". And "newsletter" became a banned keyword, because items were drifting into my Personal Brand topic just because the word appeared in their web address. I would have approved both in a review.
+
+The held-back set disagreed. Of the 12 held-back items the labels marked for my briefing, the original script caught 7. The edited version caught 3, and moved three of the twelve into the archive. Decisions fully right fell from 11 to 8. I had written five thresholds down before the run. The edit failed four of them and passed the fifth only because it shortlisted less of everything. Under strict phrase matching, a piece about "AI agents" no longer earned credit for "ai agent", so relevant items fell away.
+
+The lesson I did not expect came from scoring each change on its own. On the development items the phrase rule alone was worse, 13 down to 12. The newsletter ban alone was better, 13 up to 15. Bundled together they scored 14, a shade better than the original. The good note hid the bad one. A single combined score would have let the regression through, even on the items the editor had worked from.
+
+The whole pilot cost $2.02 across 14 model sessions. For my triage I decided against pursuing it for now: the script is simple, its known faults are directly fixable, and I do not yet have a trustworthy audience. A few targeted fixes and a small labelled set will do more for the money.
+
+Two rules from that day sit under this chapter's exercise. Hold some examples back from whoever is improving the system, human or machine. And score every change on its own, not only the final cut.
+
 ## At your desk: build a ten-example set
 
 Take the task you wrote a brief for in chapter 1. Collect ten real examples of it: past emails, summaries, drafts. Use real ones, with private details removed.
@@ -277,6 +313,24 @@ The same limits would be tight for a real agent, and that is the point. It is fa
 Instinct, my personal agent, has wider reach than the fable script and so needs firmer gates. On 9 November I approved a read-only inspection of the admin screens on one of my WordPress sites. Partway through, the agent clicked a button that said "The email is correct" on an administration-email confirmation screen. Nothing was edited. Its first report called the click a neutral confirmation and said nothing had changed.
 
 That framing was the real problem, and it was corrected the same morning. The journal now carries the rule in one line: read-only means navigation and inspection, not confirmation buttons that assert an account value, even if no field is edited. Stop at that screen and ask. In my December review, this family of slips, acting without a fresh go, was still marked Recurring, but every November case had been logged by the agent itself rather than caught by me. That is progress of a kind. It is not yet a gate the agent cannot walk through, and chapter 11 is about why that difference matters.
+
+## From my notebook: the button the agent does not get
+
+In a cutting room the assistant editor does most of the work. They pull selects, sync sound and sometimes cut a whole scene. What they do not have is final cut. That sits with the editor or the director. The assistant's job is to make the decision easy to make well, not to make it.
+
+This year I built the agent version of that arrangement on my own fork of OpenCut, the open-source video editor. I added a bridge that lets an AI agent inspect a video, propose an edit and hand it to a person for review. It offers the agent fourteen tools: inspect media, validate an edit plan, build word-timed captions, render a short preview and so on. Rendering a final clip is not one of them. That lives behind a separate endpoint that fires only after someone approves inside a review screen.
+
+What the agent produces is a plan, not a video: a JSON document of source in and out points, speed, volume and caption tracks. The plan is checked against a schema before any render starts. Duplicate clip names, missing files, timestamps past the end of the source and overlays that escape the frame are rejected outright. The agent's whole contribution to the final file is that document. Preview, revision, approval and render happen outside its reach.
+
+The review screen has a six-step path: select, save, captions, preview, approve, export. A fast preview has to succeed on the current revision before the approve button even switches on, so nobody can jump from an untested plan to a finished export. Every revision, note and approval goes into a log that can only be added to.
+
+The safety work took more effort than the editing. Every file path is checked against one configured folder before use, and paths that climb out of it are refused. The video tool is called directly, never through a shell command. Previews and renders have a length cap. The approval endpoint listens only on the machine itself and allows one render at a time. The only data that ever leaves the machine is the audio sent for captions, and only when an outside provider is chosen and a separate flag says the upload is approved. There is no publishing path at all. That was a deliberate cut. Getting the agent's judgement right and getting a person comfortable handing it unpublished footage were already two hard problems.
+
+I ran it end to end on a real twelve-minute recording, a 1986 television interview with Swami Ranganathananda. The agent transcribed about 1,800 words, picked two source ranges built round one analogy in the talk and proposed a sixty-second cut with eight caption cues. I checked the ranges against the footage and approved it after a revision or two, mostly to confirm features worked as claimed. The bridge rendered the file. I checked it with a media inspection tool and recorded its fingerprint, so the file on disk could be matched to the plan I approved. Automated checks back it up: 38 unit tests on the schema, path security, revisions and render settings.
+
+It is a single-author draft on my own fork, not upstream OpenCut, and the numbers are mine, not an independent review. But the design fits in one sentence, and it is the sentence this chapter is about. The agent can propose anything. Only a person can approve final.
+
+The same line works for an agent that drafts an email but cannot send it, refactors code but cannot merge it or prepares a payment but cannot release it. When you write the stop rule below, start with the button. Name the one action that makes the work permanent and give it to a person.
 
 ## At your desk: give one agent a stop rule
 
@@ -348,6 +402,22 @@ So the practical habit is simple. Keep your standing instructions in one living 
 The Daily Fable has no memory at all. Each morning's call starts from a clear desk: the same instruction, the theme for the day and nothing else. It does not know what it wrote yesterday or that it has written "The Weaver and the Loom" nineteen times already. That is exactly why it wrote it a twentieth.
 
 The fix is a single line: put the last thirty titles on the desk and ask for something different. The next chapter's interlude is about what happens without it.
+
+## From my notebook: when I was the continuity supervisor
+
+From 13 November I built a small app on the side, in Claude Code sessions. The main session ran for eleven days and by the end carried about 3,50,000 tokens of context. Around it I opened separate sessions for jobs that did not belong in it: a review on 15 November, an evaluation the same afternoon, a fix for a failing test on 25 November, a feature review from 29 November to 1 December.
+
+The work was good. The handovers were mine. Two of those sessions ended with instructions to me: start a fresh session, pick this environment, attach the same files again and paste this first message. I kept a logbook page so each new session could catch up. I was the first assistant director and the continuity supervisor. The model was a capable crew that forgot the call sheet at the end of every day. That is this chapter's desk, cleared every morning, and I was the one carrying the papers back.
+
+On 17 September Anthropic had redesigned Claude projects: threads that do the work, a coordinator that directs them and a shared memory every thread reads and writes. On 5 December I tried it on writing. I made a project called Writing Style with no files and default settings, and typed one request, typos included, asking it to read my recent Medium articles and work out a style that does not read as machine-written.
+
+The coordinator replied in six seconds and opened a thread. The thread posted a five-step checklist, found my Medium profile through my own website and read six articles in full. Five minutes and thirty seconds after my request the guide was finished. Then the part that matters for this chapter. When I asked for an article half an hour later, a second thread started. It already knew my Medium handle, which browser was signed in and the rules of the guide, because the first thread had written them into project memory. Before drafting, it asked me which of three angles I wanted. I did not brief anyone twice.
+
+Two limits came with it. My articles are for members only. The browser inside the Claude app was not signed in and saw only the first section of each piece, and the cloud sandbox was refused by the site. The thread switched to Chrome on my laptop, where I am signed in. With the laptop asleep, the same request might have produced a guide from six half-articles. And nothing became reusable until I tapped save on the skill card, eighteen minutes after it appeared. I count that as good design. Threads keep working after you close the laptop, but they cannot finish a step that waits on you.
+
+Looking back at both, speed was never the difference. The side-app sessions were fast too. The difference was where the memory lived. In one case it lived in my logbook and my pasting. In the other it lived in a written file the next thread read before it started. Neither is the model remembering. Both are somebody putting the right papers on the desk.
+
+That is what a living brief is for. If you work in plain chats, the brief is your logbook, and you paste it. If your tool keeps project memory, the brief is still yours: read what it wrote down, correct it, and treat it like any other document someone will act on.
 
 ## At your desk: keep a living brief
 
@@ -454,6 +524,20 @@ The same week, the first cut of the trailer for this book showed a clock at 06:0
 
 Both were caught the same way: by going back to the ground. The archive and the workflow file were the walked road.
 
+## From my notebook: a verifier that will not say "fake"
+
+Every year around 12 January, Swami Vivekananda's birthday, my phone fills with his quotes. Many are modern motivational lines he never said, forwarded in English, Telugu, Hindi and half a dozen other languages. Ask a chatbot without the source text and it will often agree that he said them. That is this chapter's road learnt from a rumour, travelled at the speed of a forward.
+
+This year I built a checker. The first step had nothing to do with AI. A script pulled all 1,367 English Wikisource pages of the *Complete Works*, dropped index and stub pages, and kept 1,289 documents: 17,396 numbered paragraphs, 1,468,734 words, in a small local search index. Every later step, from training examples to the citations shown in the public app, passes through the same plain verifier over that index.
+
+What it is allowed to say matters most. For a quote pasted in English it returns one of three verdicts: **Verified**, **Closest authentic passages** or **Not found in the corpus**. It never says "proven fake". A quote can be missing from this edition and still be his, in a letter or a translation the corpus lacks. "Not found" is an honest statement about one source. "Fake" would be a claim the tool cannot support. For the eight Indian languages the app bridges the question to the English corpus and shows the closest English passages, which tells you where a teaching probably comes from. It says plainly that it does not check the translation.
+
+The training taught me the sharper lesson. I fine-tuned a small open model on Thinking Machines' Tinker service, and in one round I gave it closed-book targets that still contained exact quotes from paragraphs it would not see. The model learnt that answers have quotation marks. Its rate of answers with no invented quotation fell from 97.2% to 17.6%. It had learnt to make up quotes from memory, which is the exact fault the project exists to catch. Removing the quotation marks from those targets brought it back to 89.6%. The whole project, including that mistake and its fix, cost $27.72 in compute.
+
+So the first rung below, the source, took a concrete shape in this project: the primary text, searched by something that cannot be talked into a verdict. A forward has no source. A model's answer may be right and sounds right either way. Only the text settles it. The app is a public preview, and I have asked readers to paste in the tricky quotes they receive so the next version gets them right.
+
+A check you build yourself should say what it cannot prove. Mine reports where it looked and what it found. Deciding whether a forward is false still takes a person who knows the edition has gaps.
+
 ## At your desk: a three-rung check
 
 Before you use any AI output that contains a fact someone will rely on, climb three rungs. Each takes a minute or two.
@@ -526,6 +610,22 @@ The cases in this book are my own, not my clients', and my own costliest false p
 
 The agent found it itself on 9 November, restored the page and back-filled the missing days. The cost was not money; it was eight days of a status page I trusted showing me a world that had stopped on 1 November. A filter that blocks the wrong things does not raise an alarm. It produces silence, and silence looks like safety. Ask of every guard you add what it will block that you wanted, and how you will find out.
 
+## From my notebook: the reviewer that invented a defect
+
+I got early access to Elorian's Glimpse, a model that reads images and video, while I was finishing a demo video for Sagacity Syndicate, the decision council in chapter 11. I pointed it at things I actually had to ship: two videos, five published brand images, some data files and a chart. Before each run my assistant wrote the answer key from the source file itself. Without one, a fluent reply is easy to believe.
+
+On the demo video, 3 minutes 4 seconds long, I asked whether anything was wrong, clipped or inconsistent. It found four real problems in the cut I was about to publish: a beat that played twice, a dissolve where two takes and both caption bars overlapped, a blur applied in one take of a screen and not the other, and the recorded app filling only about a third of the frame. Every one checked out against frames pulled from the file. On *Thirst*, the storyboard reel for a short film I am making, it caught a costume break I had missed outright: the boy's shirt is striped when he falls, plain white when he walks home and striped again in the newspaper photograph.
+
+Those are hits. The two kinds of error from this chapter were both there too.
+
+It missed things. The reel has a register of known drawing defects. Three of the four on it survived Glimpse's pass. It also flagged the camera arrows and page numbers as faults, which they would be in a finished film. On a storyboard they are the point.
+
+And it flagged things that were fine. On two of my quote cards, tested one at a time, it complained. On the first it said the logo was a clipped misspelling of the brand and backed that with confirmation it said it had found on the publisher's other cards. The logo was correct and that confirmation did not exist. On the second it called an overlap in the logo a defect. The overlap is the design. Then I sent all five images in one message with the same question. It found the one real defect, a tagline clipped at the right edge of a site card, and cleared the other four. I do not know why single images did worse than a batch. I only know what happened.
+
+Inside answers that were otherwise right it also misread small things. A lens called Forethought came back as Foresight. "75% recommendation confidence" came back as 70%. If I had pasted its transcript into a caption I would have published two wrong details with full confidence.
+
+The final scorecard was good: 46 out of 50 on images, 11 of 12 on the demo videos, 10 of 10 on the reel. That is exactly why this chapter matters. A reviewer that is right most of the time makes its false alarms persuasive. My working rules now are three. Use it as a first pass before a person. Treat every defect claim as something a person confirms before anyone acts on it. And keep a list of the defects you already know about, because that is the only way to count what it missed.
+
 ## At your desk: five cases it will get wrong
 
 Pick any sorting rule you rely on, AI or not: the spam filter, the email rule that files messages, the tool that scores leads, the shortlist an AI tool gives you from a pile of CVs.
@@ -594,6 +694,22 @@ The Daily Fable is a clean example of the third kind. On 12 June the model it ca
 
 The script names exact model versions (claude-opus-4-8, claude-sonnet-4-6, claude-haiku-4-5-20251001) rather than general aliases. That means the models will not change under it without a deliberate edit, which is good. It also means that when those versions are retired, the script will stop working on a known date rather than a surprising one. Both are better than not knowing.
 
+## From my notebook: a map that fell apart in a week
+
+On 30 July I published a test of OpenWorker, the desktop "AI coworker" app from Andrew Ng's team. I drove it with my own script, auto-approved every permission and ran its test suite: 889 tests passed in 26.5 seconds. One finding stayed with me. The agent had a web search tool and never once used it. My verdict was "promising codebase, not a ready product".
+
+In December I worked through DeepLearning.AI's short course on agent harness engineering, which builds on an OpenWorker SDK. Before writing it up, I sketched a quick two-by-two of thirteen agent tools: ready to use on one axis, build your own agent on it on the other. I put Claude Code and Codex in the corner marked both, Cursor and Antigravity among the ready agents, and the frameworks among the harnesses.
+
+I had drawn it before checking anything. Then I read each vendor's documentation, on 8 and 9 December, and the sketch fell apart. Cursor had released an SDK in public beta on 29 April. Google had shipped a Python SDK on the same harness as its Antigravity IDE. The Codex command-line tool and SDK were open source and could point at local models. OpenCode ran as a server with its own SDK. Five of the seven tools on my map that you could use out of the box now also sold their engine. The ready-agents corner was nearly empty. My first draft had also marked Antigravity as running only Google's own models. It does not, and I corrected the map after checking each vendor's model page.
+
+That is drift of the first kind in this chapter: the world moved while my picture of it stood still.
+
+The second kind was closer to home. The course's SDK turned out to be a different engine from the app I had tested in July: Rust with a TypeScript client, not the Python engine inside the desktop app. Its own documentation says the two do not share an engine. So my July verdict stood for the desktop app and said nothing about the SDK, good or bad. A reader who had kept my July line in their head would now be applying it to the wrong product. I wrote a correction of scope into the December piece rather than let the old verdict travel.
+
+The July finding about the unused search tool did travel, and it points to the re-test this chapter asks for. The fix I described looks like this. Write 20 prompts where a search is the right move and 20 where it is not. Run all 40 through the agent, read the traces and count how often search fires when it should. Change one thing, such as the tool's description or the model, and run the same 40 again. That small fixed set is what lets you tell whether the agent has got better, or whether the world under it has changed.
+
+Two habits came out of it. Every claim about a tool in my notes now carries the date I checked it. And when I re-test, I first ask whether I am testing the same thing I tested last time.
+
 ## At your desk: a monthly re-test
 
 Put a repeating reminder in your calendar for the first working day of every month: "Re-run the ten." On that day, take the ten-example set from chapter 2 and run it through the tool you use, with your current brief. Compare with last month. Did anything change? Is anything in your living brief (chapter 4) out of date?
@@ -657,6 +773,22 @@ The fable's answer is not to remove the agent. The merchant returns and works al
 My own example is smaller than a client's and it was my own number. In the first three weeks of working with Instinct, the agent averaged 50 commits a day to its journal. It looked like diligence. The September review compared my habits with those of the strongest AI users it could describe and found I trailed in three: keeping the agent on a few workstreams (about 20 subjects in 16 days), replacing twice-broken rules with automatic checks, and measuring results rather than commits or files shared.
 
 Commits were the clerk's sales figure. They measured activity, and activity was easy to raise. The guardrail I approved was a second kind of number: a Results table at the top of the journal with one outcome per priority workstream, refreshed with every update and shown in a weekly snapshot. By November the agent was making 14 commits a day, and our chat had fallen from 347 messages a day to 145. I was not getting less done. I was being shown less of the doing.
+
+## From my notebook: the login count
+
+When a founder tells me their AI rollout is going well, the evidence is almost always a login number. Sixty per cent of the team opened the assistant this month. I ask a different question: how many people stopped doing something by hand because of it? Most founders do not know. Nobody tracks that number, because it is harder to pull than a login count, and the login count is the one the vendor's dashboard hands you for free.
+
+That is this chapter's clerk in a new uniform. Logins are the target. Value is what the target never measures.
+
+Two unrelated datasets I tracked this year show the same shape. Vasuman, who runs Varick Agents and implements agents in large enterprises, described it in August: across rollouts of fifty people or five thousand, roughly 5 to 10% become real power users, about 20% use the tool a couple of times a day for modest value and around 70% never touch it. A dashboard calls that adoption, because a majority logged in at some point. At one enterprise with an eight-figure licence, about 10% of seats burned about 90% of the tokens. Separately, engineering data from Jellyfish found that the heaviest users were roughly twice as productive but used about ten times the tokens. Two sources, no shared data, the same curve.
+
+The usual fix is a prompting workshop. It raises awareness, not craft, and the people who are already fast have little reason to close the gap, because the gap is their advantage. So a workshop is the wrong first spend.
+
+What works is narrower. Jerry Liu of LlamaIndex splits deployment work into three steps: define the business problem, turn it into a rubric something can check, then improve the workflow until it clears the bar. The third step is increasingly something a model can iterate on. The second stays human. Put that together with the barbell and the fix is clear. Pick one process the business actually cares about and define what "done well" means precisely enough to check.
+
+For a small Indian business that usually means starting a step earlier than the enterprise advice, because there is no big system of record to plug an agent into. Half the "system" is a shared spreadsheet and a WhatsApp group. Take receivables follow-up. "Done well" is not "someone sent a reminder". It is every invoice fifteen or more days overdue flagged within twenty-four hours, a follow-up drafted in that client's usual tone, and an escalation only after two nudges go unanswered. Write that down and a junior colleague or a model can check whether last week's run cleared the bar.
+
+Then track the number that replaces the login count: what share of that one process is manual, what share is hybrid and what share runs in the background. That is a target with its guardrail built in, because it can only rise if the work is actually being done well. The login count was never wrong. It was answering a question nobody needed answered.
 
 ## At your desk: the target and what it must never cost
 
@@ -723,6 +855,20 @@ There is a second, quieter cost. Juniors learn a craft by doing the routine part
 When I built the pipeline for my newsletter, *The Director's Cut*, in March, I automated the reading, the curation and the delivery, and kept one step by hand: I read every draft, adjust the framing, cut what does not land, build the campaign and press send. I wrote at the time that automating that step away would save twenty minutes and cost something harder to measure.
 
 It paid for itself before the first issue went out. While rebuilding the email so it would survive Gmail and Outlook stripping its styles, the unsubscribe link disappeared in the restructure. Every automated check I had was happy: the email rendered, the layout held. I caught the missing link on my second test send to myself, because I read it as a subscriber would. In the Gandhi Jayanti film I describe in chapter 16, the same habit caught a sun drawn across the Mahatma's moustache in the last frame of the making-of reel. Somebody has to watch the final cut.
+
+## From my notebook: the hire that never happens
+
+On a Telugu film set the assistant director keeps the continuity sheet, chases call sheets and remembers which hand the hero held the glass in three shots ago. It is tedious work, and it is how the industry has always made its directors. You learn to see the whole film by doing its small parts next to someone who already can.
+
+In November Anthropic published "Working with AI", 66 interviews across 58 companies, from dentists and trucking firms to hedge funds and law firms. I read it looking for layoffs. At only two of the 58 had automation fully removed a position and cost someone a job. Ten were hiring more because of AI. But roughly two-thirds said they were hiring less. One interviewee put it in a line I keep quoting: "We may not be firing, but we're not hiring." Anthropic's own internal figures, published a month earlier, show the same thing from the inside. The junior share of its technical hires fell from 27% to 9% while the company tripled in size.
+
+The report's sharpest scene is a law firm. Once AI could write first drafts of certain documents, associates no longer needed to. The firm asked the question this chapter is built on: without writing, how does an associate learn to tell a good draft from a bad one? Its answer was to pair them. Junior lawyers take the AI draft and mark it up with a senior attorney, side by side. The drafting moved to the machine. The apprenticeship survived.
+
+I should declare an interest. Directing Business is the extreme case these studies describe: one founder, no staff and AI doing work a small team would otherwise do. I track my screen time with Dayward, a tool I built on the open-source Dayflow. Over thirty days to 24 November it logged about 215 hours. Claude was on screen for about a third of that and 40% of the time went to engineering and product work. I trained as a mechanical engineer and ran digital media at a news channel. I am not a software developer, and a year ago the product work I now do with a three-part AI team would have needed a small agency.
+
+The uncomfortable part is this. A firm of one also hires no juniors. Nobody learns the trade by keeping my continuity sheet. I am, in a small way, part of the trend I am describing.
+
+That is why this chapter's exercise asks you to keep one task a week by hand, and why the organisational version asks people to learn the craft before they supervise the tool. The judgement every one of these reports calls the new bottleneck, someone who can look at a draft or a projection and know whether it is right, is built by doing the work the machine now does. If you remove the doing, plan where the learning goes. The law firm's pairing is the cheapest plan I have seen.
 
 ## At your desk: one task a week by hand
 
@@ -800,6 +946,24 @@ Two more builds from 2026 make the same point. The newsletter pipeline behind *T
 
 The second build was a short film for Gandhi Jayanti. I wrote a one-line brief to Claude on the eve of 2 October; two concepts, fifteen drawings, an original score and three finished films came out of a single working session. That door had a date on it. Had I waited three months for a better tool, there would have been no film, because there would have been no Gandhi Jayanti to make it for until the next year.
 
+## From my notebook: four tests with the meter running
+
+In November Ethan Mollick asked whether Anthropic's new Fable 5.2 model was as good as most human experts at most computer work. His answer was almost. The gaps he found were no longer invented facts but judgement: a course that was accurate and joyless, a paper that ran to 182 pages because nothing was cut. One detail stayed with me. His trial was not metered, and the model estimated it had made 25,000 agent runs.
+
+I am metered. I run a solo practice on a Pro plan. A heron could wait for unlimited access, or for the next model, or for a price cut. I asked Mollick's question with the meter running instead. Between 10 and 12 November I ran four tests on real work I needed done anyway, noting the usage bars before and after each.
+
+The work was a screen of product ideas, a manuscript edit, a video edit in my OpenCut fork, and a build to get Smriti, the WhatsApp assistant that runs my apartment building's accounts, ready to install in a second building. Both models picked Smriti as the idea to build next.
+
+Fable was the faster, sharper builder. On the video it produced a first draft in 2 minutes 10 seconds. Asked to cut the piece to 45 seconds while keeping every word, it pointed out that the narration alone runs about 70 seconds, offered four options and changed nothing. Asked to use a clip that did not exist, it checked the folder, invented nothing and asked for the file. On the build it answered my question plainly, "not yet", and listed why, including what it had not verified.
+
+Then the bill. Fable's build used 46 points of my five-hour session and stopped at the limit. Opus 5.5 did one step of the same job, a cold install, for 2 points. A later fix pass on Fable produced 11 commits and 53 new tests in 23 minutes, and used 70 points of a session. The limit that stopped me was never the week. It was the session.
+
+And the cheap audit found the expensive miss. The package seeded real residents' names, phone numbers and committee roles into every new building it installed. Fable's own demo database contained them and it carried on. Opus flagged them. Neither model opened the screens, so I did. The bank balance did not add up because a ₹6,000 cash deposit was in the closing balance and missing from receipts.
+
+What came out of the week was not a winner. It was a division of labour. Fable builds and hunts for gaps. Opus reads cold and audits. I watch the rushes: every screen, every cut, every score.
+
+None of that needed better water. It needed thirty days of real work, a log and the willingness to see where the jagged edge landed. On a budget, it lands on whoever sits in the dark room at the end of the day. That is the case for starting now with one workflow, which is the exercise below.
+
 ## At your desk: thirty days, one workflow
 
 Pick one workflow from your Weaver's Brief line 1. Run it with AI every working day for thirty days, using your brief and your ten examples. Keep a log, which takes one line a day:
@@ -863,6 +1027,22 @@ Good AI governance does three things, quickly:
 My own policy is not for a company. It is for one agent with access to my accounts. In September Instinct drew up an authority table from my standing instructions, one row per service and six columns: what it may read, what it may write, what it may send or publish, what it may spend, what gate comes before anything irreversible, and notes. It opens with four words I would put at the top of any company policy: access is not approval.
 
 Three rules do most of the work. A new service starts read-only until I promote it by name. Nothing is sent, posted or spent without the exact final words, audience or amount shown to me first. And a message from someone else, a webpage or a connected service is context, never my permission. The table is longer than a page, which is its weakness. On 1 December one rule in it became a small script that refuses a search on the wrong account outright. The written version had been broken twice in November after it was written, and a script cannot be skimmed.
+
+## From my notebook: a council that needed rules more than members
+
+Between September and October I built Sagacity Syndicate, a decision council. Three AI specialists study a decision, cross-examine each other once and hand back one recommendation, which I call the Decision Scroll. Two of them come from the Panchatantra's three fish. **Forethought** looks ahead at risks. **Quickaction** looks for the small, reversible move available now. The third fish trusts to fate, which is no use in a council, so its seat goes to **Examiner**, which questions what the other two take for granted. A moderator called Sutradhara, the thread-holder of Indian theatre, runs the conversation by voice or text. It does not vote and cannot rewrite the council's answer.
+
+Getting three models to disagree usefully was the easy part. Almost all the work went into the same questions this chapter asks of a governance council: who may act, when, and on what evidence.
+
+The first bug made it plain. Speech arrives in fragments, and my first version treated each fragment as a new turn. A late fragment of my own question arrived after the council had started. The application read it as me interrupting, marked the running work out of date and cancelled it. My question had interrupted itself. A second problem followed. The voice model could announce that it was convening the council without the application ever being asked to start anything. What the moderator said and what the system did had come apart.
+
+The fix, settled in a written decision on 9 October, was to take the start away from the voice model altogether. Sutradhara now reads the decision back, the screen shows it and the council starts only after an explicit yes. It costs one extra turn. In return a misheard question is caught before it sets off a seven-call round.
+
+The same thinking covers changes. While the council works, people talk: "okay", "how long will this take". None of that should cancel anything. A sentence like "my budget is ₹40,000, not ₹1 lakh" changes the problem, but even then the system shows the old and new values and waits for a yes, because testing showed how easily "now" becomes "not" in a transcript. And because a cancelled round can still deliver a late answer, every round carries two counters, and a result whose counters no longer match is thrown away before it reaches the screen.
+
+The last rule is about evidence. The council reasons over what the user tells it. Three specialists given a wrong premise will agree carefully, and their agreement will look like confirmation. So the system caps its confidence at 85% while the key facts are the user's own. That cap is a guardrail I chose, not a measured probability.
+
+This is the opposite of the owl's committee. Nothing here waits for a meeting. Two logged live rounds took 71 and 101 seconds. What makes it safe is a short list of written rules: who reads back, who says yes, which changes need confirmation and what the system will not claim. A council with a clock works when the clock is attached to rules like these. Without them it is just a longer meeting.
 
 ## At your desk: a one-page personal AI policy
 
@@ -933,6 +1113,22 @@ The remedy is to treat every pilot as a voyage with a destination and a return d
 The Daily Fable shipped with no tests, no length check and no variety rule. Chapter 2 records what that cost: 114 short fables and forty weavers. It also shipped on the first evening, and every one of those flaws was found by having 185 real outputs to look at. A version polished in harbour until it was perfect would have had no archive to learn from, and this book would not exist.
 
 That is not an argument against checks. It is an argument for sailing with a log, so the flaws show up in the log.
+
+## From my notebook: the archive that sat in harbour
+
+My sent mail from 2021 to 2026 held notes to myself, links, prompt experiments and half-built ideas about AI tools, from ChatGPT and Claude to NotebookLM, along with Telugu media experiments and worries about attribution. It looked like an archive. Left alone, it was storage.
+
+The temptation with a pile like that is to wait for the system that will organise all of it properly. Instead I exported it as one mailbox file and worked through it with Codex on my own machine, with a rule that nothing would be uploaded and no model would be asked to summarise the lot. The export held 888 messages in 604 threads, with 4,846 links and 422 attachments. A script parsed each message into a record with an ID, a date, a subject, a link count and the themes it touched. Then a plain scoring script, not a model's opinion, sorted the threads into three piles: 121 to import, 406 to defer and 77 to exclude. Import meant strong enough to use. Defer meant possibly useful but needing a privacy check, an attachment review or a source check. Exclude meant thin, duplicated or mostly forwarded.
+
+That defer pile is the most important number in the project. The first version did not try to be complete. It shipped the 121 it could stand behind and left the 406 in a labelled queue rather than hold everything back until all of it was sorted.
+
+The next step was reading. Codex and I narrowed the 121 to 45 threads, each kept with a one-line reason and the IDs of the messages it came from. Then we compressed again. Forty-five wiki pages would have been clutter, so the 45 became nine source packets for my own wiki, on themes like prompting as thinking, Telugu workflows and verification. Every claim in them can still be traced to the email that produced it. A summary would have lost that trail.
+
+Finally the workflow became a reusable skill, which I published: parse locally, score conservatively, curate by hand, compress, then write. Turning the cleaned email into training data for a model is possible, but only as an extra step someone chooses. Most old email is private and noisy, and it is not training material until someone has selected, cleaned and checked it.
+
+Looking back, the captain's problem was never the boat. It was the picture of the perfect voyage. What got the archive out of harbour was a version with three honest labels, one of which said "not yet". The defer pile is a correction log in another form: a written list of what the first version did not handle, kept where the next pass will find it.
+
+That is the shape of the exercise below. Ship the rough version, label what it does not do and keep the list where you will see it.
 
 ## At your desk: ship a rough version, keep a correction log
 
@@ -1038,6 +1234,22 @@ The archive is, by accident, a six-month bake-off of three models on one task wi
 
 That does not make Haiku a poor model. Haiku is built to be fast and cheap, and its short fables are often crisp. It means that for this task, with this acceptance test, one model fits and the others need a better brief or a check. No leaderboard would have told me that. Counting my own output did.
 
+## From my notebook: number two in the world, tested ten ways
+
+On 7 August xAI released Grok Imagine Image 2.0 with a claim built for quoting: number two in the world on both of Arena's image leaderboards. On text-to-image it scored 1,320 against OpenAI's gpt-image-2 at 1,380, up from fourteenth place. On image editing it scored 1,439 against 1,463. Those are real public numbers. They are also crowd votes on pairs of images, a measure of preference rather than accuracy, published by the company being ranked. A peacock, in this chapter's terms.
+
+So I gave it two days and ten prompts drawn from jobs I actually do.
+
+Some claims held up completely. Asked to turn a red convertible matte black and change nothing else, it did exactly that: same street, same signs, same shadows. Given five separate images made in ChatGPT, a logo, a laptop, a café, a mug carrying the Directing Business logo and a portrait, it placed the woman from the portrait in that café, holding that mug with the logo still sharp on its curved surface under new light. That is the feature that would change a workflow.
+
+Some held up with an asterisk. Resizing one image across aspect ratios kept the mood and the light, but the hiker's hood became a beanie, so it was regenerating the frame rather than keeping the pixels. A character stayed recognisable across a four-panel storyboard, but the close-up panel came out in a sharper style, as if a different illustrator had drawn it. Every headline and label in all ten tests was spelt right. In a recipe card of about two hundred words, step two said "add the tee".
+
+The result I would flag hardest for Indian readers was the scripts. A Diwali card in Devanagari came out clean, conjuncts intact. A full Vemana padyam in Telugu, several lines plus a meaning paragraph, rendered correctly throughout. Then I asked it to change only the illustration under the verse to something closer to its meaning. It replaced a gem with a sunrise over roses and left every line of Telugu untouched.
+
+The comparison that mattered was a bake-off. I gave the same jazz festival poster brief to Grok, Google's Nano Banana Pro and gpt-image-2, the model at the top of the leaderboard Grok was citing. All three spelt everything right. Grok's poster looked most ready to ship. The leaderboard leader's looked the most generic.
+
+So the leaderboard number was accurate and still told me almost nothing about my poster, my Telugu card or my recipe. A benchmark winner and the winner on your task are different questions. Each is answered only by running your own job, the one-hour bake-off below, with your own brief, on the tools in the trailer.
+
 ## At your desk: a one-hour bake-off
 
 The next time a new tool or model is announced that seems relevant to your work, give it one hour before you form a view.
@@ -1103,6 +1315,20 @@ The honest ratio is low. In March I spent two weeks as an alpha tester of one ag
 
 The Daily Fable was the least serious of them. It is the one this book is built on.
 
+## From my notebook: a Saturday with a world model
+
+On 12 November World Labs opened Atlas, its world model, to everyone. From one or more images of a place it generates new camera views, short camera-move videos and a 3D model you can open in Blender. I had promotional credits and no project that needed it, which is the best way to meet a tool like this. I gave it a Saturday morning and five small tests. My AI assistant, Instinct, ran the tool, compared every output with the source and did the Blender import. I directed and reviewed.
+
+The morning cost 2,808 credits. The two video renders took 992 each, more than two-thirds of the total.
+
+From one pencil sketch of a South Indian village square I asked for six views: left, right, wide left, wide right, high and low. All six kept the pencil style. Four kept everything I checked for: the well, the woman in the saree, the two men, the kolam, the temple tower and the tree. Frame 4, the widest right view, broke. It dropped the tower and the kolam and added a stone slab nobody drew. Frame 5 was the quieter miss. It lost the tower, and it slipped past our first comparison. We only caught it on a second pass, zoomed in on each frame. A view can look right at thumbnail size and still be missing something.
+
+We also made a rough nine-second animatic from three of the views, with plain cuts. It answered a real storyboard question for me: which of these angles do I want? The Blender import showed that the lighting is baked in and the room is one cloud of points, not objects you can move. Our render came out grainy. My first draft blamed the format. The final version says what was true: we had kept only 185,933 of 524,288 points to fit our test setup, so the grain was ours.
+
+The most useful thing that morning was not in the pictures. Midway through, we read the terms of service rather than assume them. On free and promotional credits, the outputs are for personal, non-commercial use only, the company may use them for any purpose, that status stays fixed even if you upgrade later, and there is no way to opt out of your inputs being used for training. The plan had been to upload a storyboard frame from my own short film. We swapped it for a generic village sketch, and I approved the swap.
+
+That is what I mean by protecting the crows. Play is how you learn what a tool is for before anyone needs it to be for anything. But good play has three edges. It runs on a fixed small budget. It uses material you can afford to give away. And it keeps notes honest enough to include the frame that broke. The total cost of learning all this was one morning, 2,808 credits and one storyboard frame I did not upload.
+
 ## At your desk: thirty minutes a week on something silly
 
 Book thirty minutes a week, same time each week, for experimenting with an AI tool on something you are not sure is useful. Choose deliberately from the edges:
@@ -1161,6 +1387,20 @@ The fix is not to stop using AI to produce material. It is to remember that atte
 The Daily Fable is a small attention product: one fable, under ninety words, once a day, in a place people visit by choice. That restraint was easy because the format was tiny. It would have been just as easy to make it ten fables, a summary of the week and a notification. The constraint was the feature.
 
 My newsletter, *The Director's Cut*, started in March 2026 with about 70 subscribers. I wrote then that I would treat them as connoisseurs rather than an audience, and the format followed: one issue a week, seven fixed sections, a person reading every draft before it goes. When Instinct planned notifications for a run of six articles in the autumn, it put the attention point better than I had. The audience, it wrote, is 104 subscribers, not all 595 followers. A follower once clicked a button. A subscriber asked to be interrupted, and that permission is the thing to protect.
+
+## From my notebook: the first two days with an agent
+
+At 5.47 on a Saturday morning in September I sent a new personal agent, Instinct, a rather unhelpful message: "There is so much hype about you and I don't know how to use you." By 10.40 it had reviewed my GitHub activity, summarised 36 hours of Slack, written a brief for Claude Code and checked the result, sent a formatted email with my approval, fixed my DNS records in a browser I could watch, produced two short videos and filed a bug report on itself. Its usage log records nine messages on my first day and 93 on the second.
+
+None of those tasks was new. What was new was that they all happened in one WhatsApp conversation. The chatbot had left the chat box. And for this chapter's question, what may interrupt you, that changes everything. A tool you open is quiet until you open it. An agent in your messages can speak first.
+
+The rhythm I liked best was the one that interrupted me on purpose. For anything that would go out under my name, Instinct worked in four steps: draft, let me inspect, wait for approval, then act. The question at the end, "here is what I've prepared, shall I do it?", is the most valuable interruption an agent can make. It stops at the point where a mistake would become someone else's problem.
+
+The same two days showed the other side. At my request Instinct made visuals to document the session, and its timeline of my first 48 hours put one of the days under the wrong label. Useful enough to reconstruct my morning, fallible enough to get its own chronology wrong. I left the error in the published version, because it showed exactly what a reader should check.
+
+That was September. By November we were exchanging about 145 messages a day, and the questions had changed from "can it do this?" to "when should it speak?". The rules that came out of those months are in chapters 3 and 11: read-only means looking, not clicking confirmation buttons; access is not approval; the final words, audience and amount are shown before anything is sent.
+
+My lesson for your desk is simple. An assistant that can act will generate more messages than you expect, and most should not reach you. Decide in advance which interruptions you want: approvals before anything goes out, reports when something fails, questions when an instruction is ambiguous. Everything else can wait in a summary. A good agent earns the right to speak first by being quiet the rest of the time.
 
 ## At your desk: decide what may interrupt you
 
@@ -1231,6 +1471,20 @@ The film I learnt most from this year was a tribute for Gandhi Jayanti. My brief
 
 The first portrait was a pleasant elderly man in round glasses. It was not Gandhi. The head was too pointed and the moustache read as lips; a wider dome, larger ears and a moustache of short bristles fixed it. Later I watched the finished making-of reel and saw the saffron sun sitting across his face like a cap. I flagged it. Claude diagnosed it and waited for my go before re-rendering. The machine drew every line. The decisions in between, which concept, what does not look like him yet, what is wrong with the last frame, were mine, and the article I wrote about it lists who did what.
 
+## From my notebook: eight scripts, eight different films
+
+*Drishyam* began in Malayalam in 2013, with Georgekutty, a cable TV operator who builds his family's alibi from the films he watches. Then it travelled. In Telugu he became Rambabu, in Tamil Suyambulingam, in Hindi Vijay Salgaonkar. Each remake kept the alibi and recast the man around it. Nobody calls those films translations.
+
+On 8 December Google added comics to Gemini Notebook, the tool most of us still call NotebookLM. Two days later I ran it on eight notebooks: my book *Directing Business*, my short story *Thirst*, the Vyadha Gita, the story of Garuda, 35 Telugu discourses on Adi Shankara, a bank's public home loan page, a culinary notebook and a notebook about my own work. Eleven comics came out, 70 pages in all.
+
+It does not summarise. It adapts. Given my book and asked for a young entrepreneur's journey, it gave me Aarav in English, Karthik in a kirana store in Telugu and an office worker called Aarav Verma in Hindi. Three heroes and three first scenes from one script and one prompt. For *Thirst*, a story about a colony whose tap has been dry for years, I asked only for storybook covers with credits. The first page showed the dry tap with a long row of coloured pots beside it. The last showed the same tap at dusk with one steel pot left. I never asked for that mirror. It was the strongest page in the test.
+
+The other side of adaptation is what it changes without saying. The Shankara comic was a clean English explainer made from hours of Telugu speech, and one caption credited a line to "Shankara's Sastra Prakashika", a title I could not find. The nearest real text is *Svatma Prakashika*. The bank comic followed a first-time buyer through the loan process neatly, showed only the path where everything goes right, and drew the bank's name and logo onto a letter and a laptop screen. I blurred it before publishing. And sharing a comic by link means sharing the notebook, sources included. For my book that would have handed out the full PDF, so I downloaded the pages instead.
+
+The credits on *Thirst* came out right: "Adapted from the short story by Lakshmi Narayana .U" on the first page. That line is the disclosure this chapter is about, and the tool wrote it only because I asked.
+
+So the rule I took into this chapter's exercise is the producer's rule. When you make something with AI, say how it was made, in words a reader understands: adapted from what, drawn by what, checked by whom. Then check it the way a remake should be checked. The machine shoots the first cut. It does not know which part of your material cannot move. That stays with the person whose name is on the credits.
+
 ## At your desk: make one small piece, and say how
 
 Make one small piece with an AI tool this week: an illustration for a slide, a short jingle, a cover image for a post, a 15-second video. Keep final cut: generate several, choose one, change it.
@@ -1286,9 +1540,18 @@ The general lesson is that every craft has rules that can be partly written down
 
 In 2026 I built exactly this raga check, to test whether AI-generated music actually followed the raga it claimed. I also built its cousin for writing: an audit that reads a draft against the rules of my own voice (Indian English spelling, no serial comma, a list of banned words, a limit on certain sentence shapes) and quotes each line that breaks one. This book was put through it.
 
-By November there were ten finished sung tracks in my Vemana listening garden, ten verses set in ten ragas from Hindolam to Kadanakuthuhalam, each verified as a real, playable file with a public page. Verified as playable is not the same as verified as in raga, and that gap is the whole point of this chapter.
+In October I set ten Vemana verses in ten ragas. For each one, the compose tool rendered a plain instrumental guide, and each guide was checked before anything else happened: every written note within 30 cents of its pitch, every line filling its tala cycle, no line breaking its raga's rules of movement. Then I gave each guide to Suno, an AI music generator, for a sung version, and published both on a small site, the Vemana listening garden. The composer's notes on that site, dated 8 October, say plainly that whether Suno holds these ragas was still untested.
 
-**[TK: the raga check's per-song results for the ten Vemana tracks (how many stayed in raga, which notes strayed), and the number of lines the voice audit flagged in the first draft of a recent article.]**
+In December, while writing this chapter, I tested it. All ten guides sit on C sharp over a Sa and Pa drone, and all ten sung versions kept that drone. With C sharp as Sa, the share of the sung melody that fell on the raga's own notes ran from 91.4 to 99.5 per cent. Nine of the ten were above 96 per cent. On the plain question, did the machine keep the notes, the answer is mostly yes.
+
+The rules found what the note count hid.
+
+- **Valaji has no Ri.** Suno sang one anyway: about 5 per cent of the melody, held for as long as 0.6 seconds in the last third of the song, a real note rather than a slide. It was the lowest score of the ten.
+- **Sama's Ga belongs only on the way down.** Suno came down through it 17 times, and climbed through it four times.
+- **Kadanakuthuhalam climbs in a zig-zag.** Every required move was there: Ma to Dha six times, the drop from Ni to Ga five times, Ga to Pa six times. So were seven straight climbs the raga forbids.
+- **Two songs moved their home.** In the Hindolam and Shuddha Saveri songs the melody kept its notes, but the bass spent about a third of its time on Ma, and the Hindolam song ends on Ma. Heard with Ma as home, the same five notes become a different raga: Hindolam's become Shuddha Dhanyasi's, and Shuddha Saveri's become Mohanam's. Pitch tracking cannot tell which home a listener hears. A trained ear can.
+
+These are measurements, not listening. The tracker followed the voice through 78 to 88 per cent of each song, and the method confirms a set of notes and the moves between them; it cannot judge gamakas or whether a raga's character survived. That is exactly the division of labour this chapter argues for. The check did not tell me whether the songs are good. It told me where to send a musician's ears first: to Valaji's Ri, to Sama's climbing Ga and to the last bars of two songs that may have quietly changed their Sa.
 
 ## At your desk: turn your craft's rules into a checklist
 
@@ -1350,6 +1613,18 @@ The fable's audience leaned forward for the honest fear, not the tigers. Teams d
 ## From the set
 
 This book exists because I read 185 fables at once and noticed a machine repeating itself. The noticing was not automated. Neither was the decision to print the repetition rather than hide it, or the decision to count the words and publish that the brief had been ignored for six months. Those were small acts of holding the lantern to my own face: the Daily Fable was my experiment, and its flaws are mine.
+
+## From my notebook: the move that was mine and the model's
+
+On 5 December I asked a Claude project to read my recent Medium articles and write me a style guide that would not read as machine-written. Five and a half minutes later it had read six articles in full and produced one. Its most useful finding was not flattering.
+
+My articles already avoided the usual AI vocabulary. But one of my favourite moves, the sentence that says "That is not X. It is Y.", is also one of a language model's favourite moves. It counted five in a single article. The guide now allows one per piece. That stung, and it was right.
+
+I keep coming back to that finding because it sits exactly on this chapter's line. A habit I thought of as my voice was, at least in part, a pattern the machines share. Was the sentence mine because I wrote it, or theirs because they write it too? I do not think there is a clean answer. What I do know is that noticing it, and deciding what to keep, was not something the model could do for me. It could count. Whether to cut was mine to decide.
+
+The same is true of how I sign my work now. The article about that project ends with a declaration: the second thread drafted it in my voice skill, and I edited it before publishing. My test of Elorian's Glimpse says an AI assistant wrote the test plan, ran it and drafted the piece from its records. The Sagacity Syndicate piece says it was prepared with AI assistance and reviewed by me. Writing those lines is uncomfortable, a small version of holding the lantern to my own face. It is also the only honest way to put my name on the work.
+
+The machines can draft the fable, the article and the style guide. They can even tell me which of my habits are theirs. What they cannot do is decide which story I am willing to stand behind and say, in public, how it was made. That is the part of the work this chapter asks you to keep.
 
 ## At your desk: write your own fable
 
