@@ -96,7 +96,7 @@ That discovery work looks unproductive while it happens. Most experiments fail. 
 
 Much of my own 2026 was crow work. I drew shadow-puppet films in code in the style of Tholu Bommalata, built a check that listens to an AI-generated song and reports whether it stays in its raga, turned a year of time-tracking exports into a map of where my hours went and, of course, set a machine to write me a fable every morning. Some of these looked like pecking two ends of a cable together.
 
-**[TK: which of the 2026 experiments became a tool used weekly, which were dropped, and one that a client or colleague later borrowed.]**
+The honest ratio is low. In March I spent two weeks as an alpha tester of one agent platform: 154 sessions, more than $200 in compute and 25 agents built across film, content, consulting and Telugu media. One became a daily driver. Twenty-four did not, and I do not regret them; they were how I found the one. Of the year's bigger experiments, two became regular habits: the newsletter pipeline, built for a weekly issue, and Instinct, the agent that exchanged about 145 messages a day with me in November. The raga check and the shadow-puppet films stayed occasional tools, used when a piece of work calls for them.
 
 The Daily Fable was the least serious of them. It is the one this book is built on.
 
@@ -157,7 +157,7 @@ The fix is not to stop using AI to produce material. It is to remember that atte
 
 The Daily Fable is a small attention product: one fable, under ninety words, once a day, in a place people visit by choice. That restraint was easy because the format was tiny. It would have been just as easy to make it ten fables, a summary of the week and a notification. The constraint was the feature.
 
-**[TK: subscriber and open figures for Director's Cut before and after it was trimmed or restructured, if it was.]**
+My newsletter, *The Director's Cut*, started in March 2026 with about 70 subscribers. I wrote then that I would treat them as connoisseurs rather than an audience, and the format followed: one issue a week, seven fixed sections, a person reading every draft before it goes. When Instinct planned notifications for a run of six articles in the autumn, it put the attention point better than I had. The audience, it wrote, is 104 subscribers, not all 595 followers. A follower once clicked a button. A subscriber asked to be interrupted, and that permission is the thing to protect.
 
 ## At your desk: decide what may interrupt you
 

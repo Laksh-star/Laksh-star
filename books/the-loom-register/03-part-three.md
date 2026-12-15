@@ -35,7 +35,9 @@ Most AI decisions are two-way doors. Trying a tool on one workflow for thirty da
 
 The Daily Fable began on a whim. It was not part of a strategy. It was one script of about 250 lines and one scheduled job, and it was a two-way door: if I disliked it, I could delete one file. Six months later it is the primary source for two books.
 
-**[TK: the time from first idea to first working version for two of the 2026 builds (for example, Dayward Time Atlas and the Director's Cut pipeline), and what each would have cost to wait three months for.]**
+Two more builds from 2026 make the same point. The newsletter pipeline behind *The Director's Cut* went from a template on my desktop to a live, self-hosted list in one weekend in March: about an hour for the AI-assisted curation, two hours to stand up the delivery server and two more to fight the email clients. It costs about ₹500 a month. It began with about 70 subscribers, and it was a two-way door at every step: the server could be switched off and the list exported.
+
+The second build was a short film for Gandhi Jayanti. I wrote a one-line brief to Claude on the eve of 2 October; two concepts, fifteen drawings, an original score and three finished films came out of a single working session. That door had a date on it. Had I waited three months for a better tool, there would have been no film, because there would have been no Gandhi Jayanti to make it for until the next year.
 
 ## At your desk: thirty days, one workflow
 
@@ -97,7 +99,9 @@ Good AI governance does three things, quickly:
 
 ## From the set
 
-**[TK: the one-page AI policy used at Directing Business or recommended to a client, and how long the longest decision under it took.]**
+My own policy is not for a company. It is for one agent with access to my accounts. In September Instinct drew up an authority table from my standing instructions, one row per service and six columns: what it may read, what it may write, what it may send or publish, what it may spend, what gate comes before anything irreversible, and notes. It opens with four words I would put at the top of any company policy: access is not approval.
+
+Three rules do most of the work. A new service starts read-only until I promote it by name. Nothing is sent, posted or spent without the exact final words, audience or amount shown to me first. And a message from someone else, a webpage or a connected service is context, never my permission. The table is longer than a page, which is its weakness. On 1 December one rule in it became a small script that refuses a search on the wrong account outright. The written version had been broken twice in November after it was written, and a script cannot be skimmed.
 
 ## At your desk: a one-page personal AI policy
 
@@ -175,7 +179,7 @@ Take something you have been "getting ready" to do with AI: a template, a small 
 
 Keep a correction log. Every time you have to fix the output or work around the tool, write one line: date, what went wrong, what you changed. After two weeks, read the log. The top three lines are your improvement plan. This is the same discipline as the Instinct monthly review: the corrections are the curriculum.
 
-**[TK: the number of corrections logged for Instinct in its first month and in its most recent month.]**
+In Instinct's first three weeks, from 10 to 26 September, I corrected it 3.4 times a day. In November it was 0.9 times a day: 26 corrections in the month. The more interesting line in the review is the one below it. The agent logged 23 of its own slips in October and 36 in November. The corrections did not vanish. More of them moved from me to the agent, which is where a correction log should end up.
 
 **Done when** the rough version is in use and the correction log has two weeks of entries.
 

@@ -107,7 +107,9 @@ Two traps follow.
 
 ## From the set
 
-**[TK: one example from Directing Business client work where an automated screen or flag (credit, fraud, hiring or support triage) produced a costly false positive, with the numbers and what changed.]**
+The cases in this book are my own, not my clients', and my own costliest false positive came from a guard rather than a classifier. On 1 November Instinct tightened its own rule about when it may update my live status page. The new rule was too broad: it caught the routine updates too. For eight days the page quietly stopped updating. Nothing looked broken. The guard was doing exactly what it said.
+
+The agent found it itself on 9 November, restored the page and back-filled the missing days. The cost was not money; it was eight days of a status page I trusted showing me a world that had stopped on 1 November. A filter that blocks the wrong things does not raise an alarm. It produces silence, and silence looks like safety. Ask of every guard you add what it will block that you wanted, and how you will find out.
 
 ## At your desk: five cases it will get wrong
 
@@ -237,7 +239,9 @@ The fable's answer is not to remove the agent. The merchant returns and works al
 
 ## From the set
 
-**[TK: an example from CFO-in-a-Box or a Directing Business engagement where a single target (cost, collection, utilisation) damaged something unmeasured, and the guardrail that was added.]**
+My own example is smaller than a client's and it was my own number. In the first three weeks of working with Instinct, the agent averaged 50 commits a day to its journal. It looked like diligence. The September review compared my habits with those of the strongest AI users it could describe and found I trailed in three: keeping the agent on a few workstreams (about 20 subjects in 16 days), replacing twice-broken rules with automatic checks, and measuring results rather than commits or files shared.
+
+Commits were the clerk's sales figure. They measured activity, and activity was easy to raise. The guardrail I approved was a second kind of number: a Results table at the top of the journal with one outcome per priority workstream, refreshed with every update and shown in a weekly snapshot. By November the agent was making 14 commits a day, and our chat had fallen from 347 messages a day to 145. I was not getting less done. I was being shown less of the doing.
 
 ## At your desk: the target and what it must never cost
 
@@ -301,7 +305,9 @@ There is a second, quieter cost. Juniors learn a craft by doing the routine part
 
 ## From the set
 
-**[TK: one task I chose to keep doing by hand in 2026 despite having an AI build that could do it (for example, the first paragraph of every Medium article or the cinema framework analysis), and what it caught that the automated version missed.]**
+When I built the pipeline for my newsletter, *The Director's Cut*, in March, I automated the reading, the curation and the delivery, and kept one step by hand: I read every draft, adjust the framing, cut what does not land, build the campaign and press send. I wrote at the time that automating that step away would save twenty minutes and cost something harder to measure.
+
+It paid for itself before the first issue went out. While rebuilding the email so it would survive Gmail and Outlook stripping its styles, the unsubscribe link disappeared in the restructure. Every automated check I had was happy: the email rendered, the layout held. I caught the missing link on my second test send to myself, because I read it as a subscriber would. In the Gandhi Jayanti film I describe in chapter 16, the same habit caught a sun drawn across the Mahatma's moustache in the last frame of the making-of reel. Somebody has to watch the final cut.
 
 ## At your desk: one task a week by hand
 

@@ -206,7 +206,9 @@ Nobody noticed for six months, me included, because every fable read well on its
 
 There is no check either for whether the fable is new, whether it is any good or whether the moral follows from the story. Those judgements were made by one reader, me, one morning at a time, and so they were never made across the whole set. A ten-example eval for "a good fable for this page" would have included at least one rule the models broke forty times: *does not reuse a title from the last thirty days*.
 
-**[TK: the number of drafts I rejected or edited in the Director's Cut newsletter pipeline before and after I wrote example-based instructions for it.]**
+My own agent taught me the same lesson with numbers. On 27 September, Claude read three weeks of my WhatsApp chat with Instinct, my personal AI agent, and pulled out every time I had corrected it: 39 corrections in eight families. Each correction had been followed by a written rule. The review then asked which families had stopped recurring. The answer was blunt. The families that improved had been fixed with a mechanism: a readback step after every email, a standing grant, a table of what the agent may do on each account. The families still recurring had been fixed with a sentence of intent.
+
+One of those sentences asked Instinct to start every task with an estimate of time and a note saying whether it needed me. The share of its messages carrying both ran 8.7 per cent on 18 September, decayed to 1.0 per cent by 23 September and climbed back to 11.4 per cent only after my third reminder. An instruction is a hope. A test is a check. The fable archive and my agent failed in the same way, for the same reason.
 
 ## At your desk: build a ten-example set
 
@@ -272,7 +274,9 @@ The Daily Fable is a very small agent with very firm limits. It makes one call a
 
 The same limits would be tight for a real agent, and that is the point. It is far easier to widen a limit that proved too tight than to discover after the fact that there was none.
 
-**[TK: one incident from the Instinct agent's monthly reviews where it acted when it should have asked, and the rule that was added afterwards.]**
+Instinct, my personal agent, has wider reach than the fable script and so needs firmer gates. On 9 November I approved a read-only inspection of the admin screens on one of my WordPress sites. Partway through, the agent clicked a button that said "The email is correct" on an administration-email confirmation screen. Nothing was edited. Its first report called the click a neutral confirmation and said nothing had changed.
+
+That framing was the real problem, and it was corrected the same morning. The journal now carries the rule in one line: read-only means navigation and inspection, not confirmation buttons that assert an account value, even if no field is edited. Stop at that screen and ask. In my December review, this family of slips, acting without a fresh go, was still marked Recurring, but every November case had been logged by the agent itself rather than caught by me. That is progress of a kind. It is not yet a gate the agent cannot walk through, and chapter 11 is about why that difference matters.
 
 ## At your desk: give one agent a stop rule
 
@@ -518,7 +522,9 @@ Two traps follow.
 
 ## From the set
 
-**[TK: one example from Directing Business client work where an automated screen or flag (credit, fraud, hiring or support triage) produced a costly false positive, with the numbers and what changed.]**
+The cases in this book are my own, not my clients', and my own costliest false positive came from a guard rather than a classifier. On 1 November Instinct tightened its own rule about when it may update my live status page. The new rule was too broad: it caught the routine updates too. For eight days the page quietly stopped updating. Nothing looked broken. The guard was doing exactly what it said.
+
+The agent found it itself on 9 November, restored the page and back-filled the missing days. The cost was not money; it was eight days of a status page I trusted showing me a world that had stopped on 1 November. A filter that blocks the wrong things does not raise an alarm. It produces silence, and silence looks like safety. Ask of every guard you add what it will block that you wanted, and how you will find out.
 
 ## At your desk: five cases it will get wrong
 
@@ -648,7 +654,9 @@ The fable's answer is not to remove the agent. The merchant returns and works al
 
 ## From the set
 
-**[TK: an example from CFO-in-a-Box or a Directing Business engagement where a single target (cost, collection, utilisation) damaged something unmeasured, and the guardrail that was added.]**
+My own example is smaller than a client's and it was my own number. In the first three weeks of working with Instinct, the agent averaged 50 commits a day to its journal. It looked like diligence. The September review compared my habits with those of the strongest AI users it could describe and found I trailed in three: keeping the agent on a few workstreams (about 20 subjects in 16 days), replacing twice-broken rules with automatic checks, and measuring results rather than commits or files shared.
+
+Commits were the clerk's sales figure. They measured activity, and activity was easy to raise. The guardrail I approved was a second kind of number: a Results table at the top of the journal with one outcome per priority workstream, refreshed with every update and shown in a weekly snapshot. By November the agent was making 14 commits a day, and our chat had fallen from 347 messages a day to 145. I was not getting less done. I was being shown less of the doing.
 
 ## At your desk: the target and what it must never cost
 
@@ -712,7 +720,9 @@ There is a second, quieter cost. Juniors learn a craft by doing the routine part
 
 ## From the set
 
-**[TK: one task I chose to keep doing by hand in 2026 despite having an AI build that could do it (for example, the first paragraph of every Medium article or the cinema framework analysis), and what it caught that the automated version missed.]**
+When I built the pipeline for my newsletter, *The Director's Cut*, in March, I automated the reading, the curation and the delivery, and kept one step by hand: I read every draft, adjust the framing, cut what does not land, build the campaign and press send. I wrote at the time that automating that step away would save twenty minutes and cost something harder to measure.
+
+It paid for itself before the first issue went out. While rebuilding the email so it would survive Gmail and Outlook stripping its styles, the unsubscribe link disappeared in the restructure. Every automated check I had was happy: the email rendered, the layout held. I caught the missing link on my second test send to myself, because I read it as a subscriber would. In the Gandhi Jayanti film I describe in chapter 16, the same habit caught a sun drawn across the Mahatma's moustache in the last frame of the making-of reel. Somebody has to watch the final cut.
 
 ## At your desk: one task a week by hand
 
@@ -786,7 +796,9 @@ Most AI decisions are two-way doors. Trying a tool on one workflow for thirty da
 
 The Daily Fable began on a whim. It was not part of a strategy. It was one script of about 250 lines and one scheduled job, and it was a two-way door: if I disliked it, I could delete one file. Six months later it is the primary source for two books.
 
-**[TK: the time from first idea to first working version for two of the 2026 builds (for example, Dayward Time Atlas and the Director's Cut pipeline), and what each would have cost to wait three months for.]**
+Two more builds from 2026 make the same point. The newsletter pipeline behind *The Director's Cut* went from a template on my desktop to a live, self-hosted list in one weekend in March: about an hour for the AI-assisted curation, two hours to stand up the delivery server and two more to fight the email clients. It costs about ₹500 a month. It began with about 70 subscribers, and it was a two-way door at every step: the server could be switched off and the list exported.
+
+The second build was a short film for Gandhi Jayanti. I wrote a one-line brief to Claude on the eve of 2 October; two concepts, fifteen drawings, an original score and three finished films came out of a single working session. That door had a date on it. Had I waited three months for a better tool, there would have been no film, because there would have been no Gandhi Jayanti to make it for until the next year.
 
 ## At your desk: thirty days, one workflow
 
@@ -848,7 +860,9 @@ Good AI governance does three things, quickly:
 
 ## From the set
 
-**[TK: the one-page AI policy used at Directing Business or recommended to a client, and how long the longest decision under it took.]**
+My own policy is not for a company. It is for one agent with access to my accounts. In September Instinct drew up an authority table from my standing instructions, one row per service and six columns: what it may read, what it may write, what it may send or publish, what it may spend, what gate comes before anything irreversible, and notes. It opens with four words I would put at the top of any company policy: access is not approval.
+
+Three rules do most of the work. A new service starts read-only until I promote it by name. Nothing is sent, posted or spent without the exact final words, audience or amount shown to me first. And a message from someone else, a webpage or a connected service is context, never my permission. The table is longer than a page, which is its weakness. On 1 December one rule in it became a small script that refuses a search on the wrong account outright. The written version had been broken twice in November after it was written, and a script cannot be skimmed.
 
 ## At your desk: a one-page personal AI policy
 
@@ -926,7 +940,7 @@ Take something you have been "getting ready" to do with AI: a template, a small 
 
 Keep a correction log. Every time you have to fix the output or work around the tool, write one line: date, what went wrong, what you changed. After two weeks, read the log. The top three lines are your improvement plan. This is the same discipline as the Instinct monthly review: the corrections are the curriculum.
 
-**[TK: the number of corrections logged for Instinct in its first month and in its most recent month.]**
+In Instinct's first three weeks, from 10 to 26 September, I corrected it 3.4 times a day. In November it was 0.9 times a day: 26 corrections in the month. The more interesting line in the review is the one below it. The agent logged 23 of its own slips in October and 36 in November. The corrections did not vanish. More of them moved from me to the agent, which is where a correction log should end up.
 
 **Done when** the rough version is in use and the correction log has two weeks of entries.
 
@@ -1085,7 +1099,7 @@ That discovery work looks unproductive while it happens. Most experiments fail. 
 
 Much of my own 2026 was crow work. I drew shadow-puppet films in code in the style of Tholu Bommalata, built a check that listens to an AI-generated song and reports whether it stays in its raga, turned a year of time-tracking exports into a map of where my hours went and, of course, set a machine to write me a fable every morning. Some of these looked like pecking two ends of a cable together.
 
-**[TK: which of the 2026 experiments became a tool used weekly, which were dropped, and one that a client or colleague later borrowed.]**
+The honest ratio is low. In March I spent two weeks as an alpha tester of one agent platform: 154 sessions, more than $200 in compute and 25 agents built across film, content, consulting and Telugu media. One became a daily driver. Twenty-four did not, and I do not regret them; they were how I found the one. Of the year's bigger experiments, two became regular habits: the newsletter pipeline, built for a weekly issue, and Instinct, the agent that exchanged about 145 messages a day with me in November. The raga check and the shadow-puppet films stayed occasional tools, used when a piece of work calls for them.
 
 The Daily Fable was the least serious of them. It is the one this book is built on.
 
@@ -1146,7 +1160,7 @@ The fix is not to stop using AI to produce material. It is to remember that atte
 
 The Daily Fable is a small attention product: one fable, under ninety words, once a day, in a place people visit by choice. That restraint was easy because the format was tiny. It would have been just as easy to make it ten fables, a summary of the week and a notification. The constraint was the feature.
 
-**[TK: subscriber and open figures for Director's Cut before and after it was trimmed or restructured, if it was.]**
+My newsletter, *The Director's Cut*, started in March 2026 with about 70 subscribers. I wrote then that I would treat them as connoisseurs rather than an audience, and the format followed: one issue a week, seven fixed sections, a person reading every draft before it goes. When Instinct planned notifications for a run of six articles in the autumn, it put the attention point better than I had. The audience, it wrote, is 104 subscribers, not all 595 followers. A follower once clicked a button. A subscriber asked to be interrupted, and that permission is the thing to protect.
 
 ## At your desk: decide what may interrupt you
 
@@ -1213,7 +1227,9 @@ The two trailers for these books were drawn in code rather than generated. Every
 
 That is one honest way to work with the lamp: let the machine do the carpentry and keep the choices about what the audience sees.
 
-**[TK: one of the 2026 shadow-play or verse films, with how long it took, which parts were generated, which were drawn and what the audience response was.]**
+The film I learnt most from this year was a tribute for Gandhi Jayanti. My brief to Claude was one sentence, and I asked for concepts before any video. It came back with two, and I chose both, square format, with my sign-off. Nothing in either film was generated as pixels. The portrait at the end is 31 strokes written as drawing instructions; the seven principles and eight life scenes before it are fifteen more drawings in the same form. Each film is 1,860 frames, captured from a browser one at a time. The music, a tanpura drone, a flute line in a Bhupali mood and a temple bell, was composed as a list of notes and synthesised, because the recordings people know are copyrighted.
+
+The first portrait was a pleasant elderly man in round glasses. It was not Gandhi. The head was too pointed and the moustache read as lips; a wider dome, larger ears and a moustache of short bristles fixed it. Later I watched the finished making-of reel and saw the saffron sun sitting across his face like a cap. I flagged it. Claude diagnosed it and waited for my go before re-rendering. The machine drew every line. The decisions in between, which concept, what does not look like him yet, what is wrong with the last frame, were mine, and the article I wrote about it lists who did what.
 
 ## At your desk: make one small piece, and say how
 
@@ -1270,7 +1286,9 @@ The general lesson is that every craft has rules that can be partly written down
 
 In 2026 I built exactly this raga check, to test whether AI-generated music actually followed the raga it claimed. I also built its cousin for writing: an audit that reads a draft against the rules of my own voice (Indian English spelling, no serial comma, a list of banned words, a limit on certain sentence shapes) and quotes each line that breaks one. This book was put through it.
 
-**[TK: results of the raga check on a sample of AI-generated songs (how many stayed in raga, which notes strayed), and how many lines the voice audit flagged in the first draft of a recent article.]**
+By November there were ten finished sung tracks in my Vemana listening garden, ten verses set in ten ragas from Hindolam to Kadanakuthuhalam, each verified as a real, playable file with a public page. Verified as playable is not the same as verified as in raga, and that gap is the whole point of this chapter.
+
+**[TK: the raga check's per-song results for the ten Vemana tracks (how many stayed in raga, which notes strayed), and the number of lines the voice audit flagged in the first draft of a recent article.]**
 
 ## At your desk: turn your craft's rules into a checklist
 

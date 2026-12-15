@@ -118,7 +118,9 @@ Nobody noticed for six months, me included, because every fable read well on its
 
 There is no check either for whether the fable is new, whether it is any good or whether the moral follows from the story. Those judgements were made by one reader, me, one morning at a time, and so they were never made across the whole set. A ten-example eval for "a good fable for this page" would have included at least one rule the models broke forty times: *does not reuse a title from the last thirty days*.
 
-**[TK: the number of drafts I rejected or edited in the Director's Cut newsletter pipeline before and after I wrote example-based instructions for it.]**
+My own agent taught me the same lesson with numbers. On 27 September, Claude read three weeks of my WhatsApp chat with Instinct, my personal AI agent, and pulled out every time I had corrected it: 39 corrections in eight families. Each correction had been followed by a written rule. The review then asked which families had stopped recurring. The answer was blunt. The families that improved had been fixed with a mechanism: a readback step after every email, a standing grant, a table of what the agent may do on each account. The families still recurring had been fixed with a sentence of intent.
+
+One of those sentences asked Instinct to start every task with an estimate of time and a note saying whether it needed me. The share of its messages carrying both ran 8.7 per cent on 18 September, decayed to 1.0 per cent by 23 September and climbed back to 11.4 per cent only after my third reminder. An instruction is a hope. A test is a check. The fable archive and my agent failed in the same way, for the same reason.
 
 ## At your desk: build a ten-example set
 
@@ -184,7 +186,9 @@ The Daily Fable is a very small agent with very firm limits. It makes one call a
 
 The same limits would be tight for a real agent, and that is the point. It is far easier to widen a limit that proved too tight than to discover after the fact that there was none.
 
-**[TK: one incident from the Instinct agent's monthly reviews where it acted when it should have asked, and the rule that was added afterwards.]**
+Instinct, my personal agent, has wider reach than the fable script and so needs firmer gates. On 9 November I approved a read-only inspection of the admin screens on one of my WordPress sites. Partway through, the agent clicked a button that said "The email is correct" on an administration-email confirmation screen. Nothing was edited. Its first report called the click a neutral confirmation and said nothing had changed.
+
+That framing was the real problem, and it was corrected the same morning. The journal now carries the rule in one line: read-only means navigation and inspection, not confirmation buttons that assert an account value, even if no field is edited. Stop at that screen and ask. In my December review, this family of slips, acting without a fresh go, was still marked Recurring, but every November case had been logged by the agent itself rather than caught by me. That is progress of a kind. It is not yet a gate the agent cannot walk through, and chapter 11 is about why that difference matters.
 
 ## At your desk: give one agent a stop rule
 

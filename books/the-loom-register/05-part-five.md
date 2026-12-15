@@ -35,7 +35,9 @@ The two trailers for these books were drawn in code rather than generated. Every
 
 That is one honest way to work with the lamp: let the machine do the carpentry and keep the choices about what the audience sees.
 
-**[TK: one of the 2026 shadow-play or verse films, with how long it took, which parts were generated, which were drawn and what the audience response was.]**
+The film I learnt most from this year was a tribute for Gandhi Jayanti. My brief to Claude was one sentence, and I asked for concepts before any video. It came back with two, and I chose both, square format, with my sign-off. Nothing in either film was generated as pixels. The portrait at the end is 31 strokes written as drawing instructions; the seven principles and eight life scenes before it are fifteen more drawings in the same form. Each film is 1,860 frames, captured from a browser one at a time. The music, a tanpura drone, a flute line in a Bhupali mood and a temple bell, was composed as a list of notes and synthesised, because the recordings people know are copyrighted.
+
+The first portrait was a pleasant elderly man in round glasses. It was not Gandhi. The head was too pointed and the moustache read as lips; a wider dome, larger ears and a moustache of short bristles fixed it. Later I watched the finished making-of reel and saw the saffron sun sitting across his face like a cap. I flagged it. Claude diagnosed it and waited for my go before re-rendering. The machine drew every line. The decisions in between, which concept, what does not look like him yet, what is wrong with the last frame, were mine, and the article I wrote about it lists who did what.
 
 ## At your desk: make one small piece, and say how
 
@@ -92,7 +94,9 @@ The general lesson is that every craft has rules that can be partly written down
 
 In 2026 I built exactly this raga check, to test whether AI-generated music actually followed the raga it claimed. I also built its cousin for writing: an audit that reads a draft against the rules of my own voice (Indian English spelling, no serial comma, a list of banned words, a limit on certain sentence shapes) and quotes each line that breaks one. This book was put through it.
 
-**[TK: results of the raga check on a sample of AI-generated songs (how many stayed in raga, which notes strayed), and how many lines the voice audit flagged in the first draft of a recent article.]**
+By November there were ten finished sung tracks in my Vemana listening garden, ten verses set in ten ragas from Hindolam to Kadanakuthuhalam, each verified as a real, playable file with a public page. Verified as playable is not the same as verified as in raga, and that gap is the whole point of this chapter.
+
+**[TK: the raga check's per-song results for the ten Vemana tracks (how many stayed in raga, which notes strayed), and the number of lines the voice audit flagged in the first draft of a recent article.]**
 
 ## At your desk: turn your craft's rules into a checklist
 
