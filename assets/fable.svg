@@ -1,4 +1,4 @@
-<svg viewBox="0 0 840 415" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Heron Who Would Not Choose">
+<svg viewBox="0 0 840 388" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Projectionist and the Mirror">
   <defs>
     <linearGradient id="parchment" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#1d1f33"/>
@@ -15,17 +15,16 @@
       @keyframes draw { to { stroke-dashoffset: 0; } }
     </style>
   </defs>
-  <rect width="840" height="415" rx="14" fill="url(#parchment)" stroke="#2e3354" stroke-width="1.5"/>
-  <text class="head" x="70" y="52">✦ The Heron Who Would Not Choose</text>
+  <rect width="840" height="388" rx="14" fill="url(#parchment)" stroke="#2e3354" stroke-width="1.5"/>
+  <text class="head" x="70" y="52">✦ The Projectionist and the Mirror</text>
   <line class="rule" x1="70" y1="66" x2="770" y2="66"/>
-  <text style="animation-delay:0.80s" class="body ln" x="70" y="96">A heron directed three fishing birds along the river. Each dawn they</text>
-  <text style="animation-delay:0.98s" class="body ln" x="70" y="123">asked, "Which bend today, the deep or the shallow?" The heron, fearing</text>
-  <text style="animation-delay:1.16s" class="body ln" x="70" y="150">blame for empty beaks, said only, "Decide among yourselves." So they</text>
-  <text style="animation-delay:1.34s" class="body ln" x="70" y="177">argued while the tide turned. The minnows scattered, the mudflats dried,</text>
-  <text style="animation-delay:1.52s" class="body ln" x="70" y="204">and the kingfisher left for another master. By dusk the heron stood alone</text>
-  <text style="animation-delay:1.70s" class="body ln" x="70" y="231">on the bank, perfectly blameless, perfectly hungry, watching the water</text>
-  <text style="animation-delay:1.88s" class="body ln" x="70" y="258">carry off every fish it had refused to claim.</text>
-  <text style="animation-delay:2.06s" class="moral ln" x="70" y="299">Moral: A leader who dodges the choice still swallows its</text>
-  <text style="animation-delay:2.24s" class="moral ln" x="70" y="325">consequences.</text>
-  <text class="meta" x="70" y="387">a leadership &amp; management fable · told fresh on 15 Dec 2026 · today's voice: Opus 4.8 (depth)</text>
+  <text style="animation-delay:0.80s" class="body ln" x="70" y="96">A filmmaker crafted a script about a greedy merchant, hoping audiences</text>
+  <text style="animation-delay:0.98s" class="body ln" x="70" y="123">would see themselves and reform. They watched, laughed, and left</text>
+  <text style="animation-delay:1.16s" class="body ln" x="70" y="150">unchanged. Years later, the filmmaker screened the same film to</text>
+  <text style="animation-delay:1.34s" class="body ln" x="70" y="177">themselves. Alone in the theater, they recognized their own hunger for</text>
+  <text style="animation-delay:1.52s" class="body ln" x="70" y="204">fame reflected perfectly on screen. Only then did the story's truth reach</text>
+  <text style="animation-delay:1.70s" class="body ln" x="70" y="231">them.</text>
+  <text style="animation-delay:1.88s" class="moral ln" x="70" y="272">Moral: We see most clearly what we first refuse to see in</text>
+  <text style="animation-delay:2.06s" class="moral ln" x="70" y="298">ourselves.</text>
+  <text class="meta" x="70" y="360">a cinema &amp; storytelling fable · told fresh on 16 Dec 2026 · today's voice: Haiku 4.5 (efficiency)</text>
 </svg>

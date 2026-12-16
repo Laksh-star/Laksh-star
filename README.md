@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Heron Who Would Not Choose** — *A leader who dodges the choice still swallows its consequences.* (15 Dec 2026)
+> **The Projectionist and the Mirror** — *We see most clearly what we first refuse to see in ourselves.* (16 Dec 2026)
 >
-> <sub>🎙️ A day for depth — Opus holds the pen. — *told by Opus 4.8*</sub>
+> <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
