@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Projectionist and the Mirror** — *We see most clearly what we first refuse to see in ourselves.* (16 Dec 2026)
+> **The Algorithm and the Crow** — *A discovered advantage dies the moment you make it everyone's strategy.* (17 Dec 2026)
 >
-> <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
+> <sub>🎙️ Balance suits today — Sonnet writes. — *told by Sonnet 4.6*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
