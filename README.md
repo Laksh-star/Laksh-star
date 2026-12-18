@@ -15,7 +15,7 @@
 </div>
 
 <!--FABLE:START-->
-> **The Algorithm and the Crow** — *A discovered advantage dies the moment you make it everyone's strategy.* (17 Dec 2026)
+> **The Weaver and Her Tireless Loom** — *The tool that never tires still inherits every mistake you make.* (18 Dec 2026)
 >
 > <sub>🎙️ Balance suits today — Sonnet writes. — *told by Sonnet 4.6*</sub>
 <!--FABLE:END-->
