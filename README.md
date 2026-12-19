@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Weaver and Her Tireless Loom** — *The tool that never tires still inherits every mistake you make.* (18 Dec 2026)
+> **The Owl Who Called More Meetings** — *A perfect decision made too late is just a well-reasoned regret.* (19 Dec 2026)
 >
-> <sub>🎙️ Balance suits today — Sonnet writes. — *told by Sonnet 4.6*</sub>
+> <sub>🎙️ Neither fastest nor most grand, the middle measure steadies the hand — who writes today? — *told by Sonnet 4.6*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
