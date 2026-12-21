@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Projectionist and the Mirror** — *Stories reveal truth by forcing us to recognize ourselves within them.* (20 Dec 2026)
+> **The Peacock's Followers** — *Attention gathers around those who give, not those who merely glitter.* (21 Dec 2026)
 >
-> <sub>🎙️ I am the swiftest of the three, costing least to set a thought free — who writes today? — *told by Haiku 4.5*</sub>
+> <sub>🎙️ A day for depth — Opus holds the pen. — *told by Opus 4.8*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
