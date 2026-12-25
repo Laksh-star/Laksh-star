@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Lantern and the Shadow** — *The truth a film tells is rarely the one its maker intended.* (24 Dec 2026)
+> **The Peacock and the Smartphone** — *Beauty that cannot be shared becomes invisible in the age of connection.* (25 Dec 2026)
 >
-> <sub>🎙️ Balance suits today — Sonnet writes. — *told by Sonnet 4.6*</sub>
+> <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
