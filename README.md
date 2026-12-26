@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Peacock and the Smartphone** — *Beauty that cannot be shared becomes invisible in the age of connection.* (25 Dec 2026)
+> **The Weaver and the Loom** — *Automation amplifies human judgment; it cannot replace it.* (26 Dec 2026)
 >
-> <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
+> <sub>🎙️ I am the swiftest of the three, costing least to set a thought free — who writes today? — *told by Haiku 4.5*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
