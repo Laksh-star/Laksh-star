@@ -1,4 +1,4 @@
-<svg viewBox="0 0 840 388" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Mirror and the Lamp">
+<svg viewBox="0 0 840 361" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Crow and the Smartphone">
   <defs>
     <linearGradient id="parchment" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#1d1f33"/>
@@ -15,16 +15,15 @@
       @keyframes draw { to { stroke-dashoffset: 0; } }
     </style>
   </defs>
-  <rect width="840" height="388" rx="14" fill="url(#parchment)" stroke="#2e3354" stroke-width="1.5"/>
-  <text class="head" x="70" y="52">✦ The Mirror and the Lamp</text>
+  <rect width="840" height="361" rx="14" fill="url(#parchment)" stroke="#2e3354" stroke-width="1.5"/>
+  <text class="head" x="70" y="52">✦ The Crow and the Smartphone</text>
   <line class="rule" x1="70" y1="66" x2="770" y2="66"/>
-  <text style="animation-delay:0.80s" class="body ln" x="70" y="96">A filmmaker crafted a script about betrayal so perfectly that audiences</text>
-  <text style="animation-delay:0.98s" class="body ln" x="70" y="123">wept, convinced it was documentary truth. Critics praised its realism. Yet</text>
-  <text style="animation-delay:1.16s" class="body ln" x="70" y="150">the story was invented. Years later, the filmmaker's own betrayal mirrored</text>
-  <text style="animation-delay:1.34s" class="body ln" x="70" y="177">the script exactly. An audience member recognized it and approached her:</text>
-  <text style="animation-delay:1.52s" class="body ln" x="70" y="204">"Your film predicted your life." The director replied, "No. My life</text>
-  <text style="animation-delay:1.70s" class="body ln" x="70" y="231">finally caught up to what I always knew.</text>
-  <text style="animation-delay:1.88s" class="moral ln" x="70" y="272">Moral: Stories reveal truth not by copying reality, but by</text>
-  <text style="animation-delay:2.06s" class="moral ln" x="70" y="298">understanding it first.</text>
-  <text class="meta" x="70" y="360">a cinema &amp; storytelling fable · told fresh on 28 Dec 2026 · today's voice: Haiku 4.5 (efficiency)</text>
+  <text style="animation-delay:0.80s" class="body ln" x="70" y="96">A clever crow discovered a glowing rectangle in the grass. Mesmerized, it</text>
+  <text style="animation-delay:0.98s" class="body ln" x="70" y="123">pecked and tilted its head at dancing lights for hours, neglecting its</text>
+  <text style="animation-delay:1.16s" class="body ln" x="70" y="150">family. A wise owl perched nearby asked, "Why abandon the forest for that</text>
+  <text style="animation-delay:1.34s" class="body ln" x="70" y="177">cold glow?" The crow replied, "Because it shows me endless shiny things."</text>
+  <text style="animation-delay:1.52s" class="body ln" x="70" y="204">The owl nodded: "And how many have fed your hungry chicks?"</text>
+  <text style="animation-delay:1.70s" class="moral ln" x="70" y="245">Moral: Distraction consumes time meant for what truly nourishes</text>
+  <text style="animation-delay:1.88s" class="moral ln" x="70" y="271">us.</text>
+  <text class="meta" x="70" y="333">a the Panchatantra tradition fable · told fresh on 29 Dec 2026 · today's voice: Haiku 4.5 (efficiency)</text>
 </svg>

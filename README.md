@@ -15,7 +15,7 @@
 </div>
 
 <!--FABLE:START-->
-> **The Mirror and the Lamp** — *Stories reveal truth not by copying reality, but by understanding it first.* (28 Dec 2026)
+> **The Crow and the Smartphone** — *Distraction consumes time meant for what truly nourishes us.* (29 Dec 2026)
 >
 > <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
 <!--FABLE:END-->
