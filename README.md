@@ -15,9 +15,9 @@
 </div>
 
 <!--FABLE:START-->
-> **The Crow and the Smartphone** — *Distraction consumes time meant for what truly nourishes us.* (29 Dec 2026)
+> **The Weaver and the Loom-Spirit** — *Automation multiplies the hand, but judgment still decides the thread.* (30 Dec 2026)
 >
-> <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
+> <sub>🎙️ A day for depth — Opus holds the pen. — *told by Opus 4.8*</sub>
 <!--FABLE:END-->
 
 <sub>📜 [Browse the full archive of past fables →](fables/)</sub>
