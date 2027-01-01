@@ -15,7 +15,7 @@
 </div>
 
 <!--FABLE:START-->
-> **The Director and the Forking Road** — *Indecision costs more than any wrong decision made together.* (31 Dec 2026)
+> **The Projectionist's Mirror** — *Films reveal what audiences need to see, not what filmmakers intend to show.* (01 Jan 2027)
 >
 > <sub>🎙️ Today is a day for efficiency — and so, Haiku it is. — *told by Haiku 4.5*</sub>
 <!--FABLE:END-->
